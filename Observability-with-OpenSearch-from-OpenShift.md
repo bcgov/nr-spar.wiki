@@ -105,3 +105,73 @@ If you want to understand more about ECS, take a look on these links:
 
 - [Commong Log Format on Wikipedia](https://en.wikipedia.org/wiki/Common_Log_Format)
 - [Common Schema on Confluence](https://apps.nrs.gov.bc.ca/int/confluence/display/1TEAM/Common+Schema)
+
+## Fluent Bit Configurations and Funbucks
+
+Your applications needs to have its own FluentBit configuration. This is done using **Funbucks**. Funbucks enables you to configure your applications's input, parser, filter and outputs. Through Funbucks you can put your configuration in place, and using its command line instructions you can generate final files that can be used, including files for OpenShift.
+
+At the time of this writing, Funbucks doesn't provide a template, so you need to copy an existing application and modify according to your application needs.
+
+Key notes for Funbucks:
+
+- You need to log your application's message using single quote, otherwise parsing issues will be faced;
+- In case you're sending the timestamp in UTC, update your `event.dataset` to `application.log.utc`;
+- The `typeTag` variable comes from `config/server/app_spar.json` (where app_spar.json is the file created for SPAR). In this file look the key `apps.id`;
+- You'll need an input file path, where the log will come from. This should be defined in the file `config/templates/app_spar_postgres/app_spar_postgres.json` (where app_spar_postgres is the name created for SPAR). In this file look for the key `context.inputFile`;
+  - Note that the variable name inside `context` may change. You can name it as you wish, but make sure to reference the same name in the `input/inputs.conf.njk` file.
+- Make sure to double check the filters.conf.njk file. Here is where some tags will be added or handled. There are required items:
+  - `Add service.name spar_postgres_api`
+  - `Add service.type postgres_api`
+- Also on this same file (filters), feel free to remove tags that are being sent by your application logs, like these:
+  - `Add event.category web`
+  - `Add event.kind event`
+
+### Getting started with Fluent Bit
+
+- What it is: https://docs.fluentbit.io/manual/about/what-is-fluent-bit
+- Key concepts: https://docs.fluentbit.io/manual/concepts/key-concepts
+- Inputs: https://docs.fluentbit.io/manual/pipeline/inputs
+- Parsers: https://docs.fluentbit.io/manual/pipeline/parsers
+- Filters: https://docs.fluentbit.io/manual/pipeline/filters
+- Outputs: https://docs.fluentbit.io/manual/pipeline/outputs
+
+You can learn more about Funbuck on its repository, here: https://github.com/bcgov-nr/nr-funbucks
+
+### FluentBit Config files for SPAR
+
+- File **config/server/app_spar.json**
+```json
+{
+  "address": "",
+  "proxy": "",
+  "logsProxyDisabled": "true",
+  "os": "openshift",
+  "apps": [
+    {
+      "id": "spar",
+      "type": "app_spar_postgres",
+      "context": {
+        "environment": "production"
+      }
+    }
+  ],
+  "context": {
+    "fluentLogFileEnabled": false
+  },
+  "oc": {
+    "configmap": {
+      "metadata": {
+        "name": "spar-config",
+        "labels": {
+          "app": "nr-spar-backend"
+        }
+      },
+      "prefix": "{{- if .Values.fluentbit.enable -}}\n",
+      "suffix": "\n{{- end -}}"
+    },
+    "volume": {
+      "indent": 6
+    }
+  }
+}
+```
