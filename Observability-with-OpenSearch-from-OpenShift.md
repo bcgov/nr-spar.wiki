@@ -129,6 +129,12 @@ Key notes for Funbucks:
   - `Add event.category web`
   - `Add event.kind event`
 
+### Running Funbucks commands to generate your config files
+
+- You can generate all the output files with (from Funbucks repo root dir): `./bin/dev gen -s app_spar`
+  - In case you're generating for local testing, add the `-l` flag: `./bin/dev gen -l -s app_spar`
+- Once you finished, you can generate the OpenShift template yml with: `./bin/dev oc -s app_spar`
+
 ### Getting started with Fluent Bit
 
 - What it is: https://docs.fluentbit.io/manual/about/what-is-fluent-bit
