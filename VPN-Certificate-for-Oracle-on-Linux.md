@@ -4,7 +4,7 @@ When you first try running Oracle API locally, you'll be required to be connecte
 
 Grab the certificate
 ```bash
-echo | openssl s_client -legacy_server_connect -showcerts -servername vpn.gov.bc.ca -connect vpn.gov.bc.ca:443 | openssl x509 > vpn.cr
+echo | openssl s_client -legacy_server_connect -showcerts -servername vpn.gov.bc.ca -connect vpn.gov.bc.ca:443 | openssl x509 > vpn.crt
 ```
 
 Copy to system certificate
