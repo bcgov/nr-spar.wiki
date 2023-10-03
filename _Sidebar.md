@@ -1,7 +1,7 @@
 Welcome to Evergreen Team Wiki page.
 
 ## Database
-- [Connect to OpenShift TEST Postgres Database](https://test.com)
+- [Connect to TEST Postgres DB locally with DBeaver](https://github.com/bcgov/nr-spar/wiki/Connecting-to-TEST-Postgres-DB-locally-with-DBeaver)
 
 ## Scrum
 - [Story Points Estimation Chart](https://github.com/bcgov/nr-spar/wiki/Story-Points-Estimation-Chart)
