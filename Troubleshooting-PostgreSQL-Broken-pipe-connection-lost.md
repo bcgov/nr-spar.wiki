@@ -44,7 +44,33 @@ docker run -p 5432:5432 --rm \
 
 But if you want to run directly the postgres image:
 ```sh
-Keep going from here
+docker run -p 5432:5432 --rm \
+  --name postgres \
+  -e POSTGRES_USER=postgres \
+  -e POSTGRES_PASSWORD=default \
+  -e POSTGRES_DB=postgres \
+  -v /data:/var/lib/postgresql/spar-data \
+  postgis/postgis:15-master
+```
+
+With the running container, you now need to connect and start a bash on it. For that you can use the container id or the container name. Let's say you named your container `postgres`, you can run:
+
+```sh
+docker exec -it postgres bash
+```
+
+If you do not know your container name or id, check with `docker ps`.
+
+Once connected, you should see something like this: `root@8915b30662be:/#`. Now we want to extract a file from it, the file is located in `/var/lib/postgresql/data` and it's called `postgresql.conf`. Make sure the file is there before trying to copy it. Try this:
+
+```sh
+ls -l /var/lib/postgresql/data/postgresql.conf
+```
+
+If it's there, you can now leave the container and run the docker copy command:
+
+```sh
+Here
 ```
 
 ### Changing the configuration file
