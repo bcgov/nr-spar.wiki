@@ -70,17 +70,50 @@ ls -l /var/lib/postgresql/data/postgresql.conf
 If it's there, you can now leave the container and run the docker copy command:
 
 ```sh
-Here
+docker cp postgres:/var/lib/postgresql/data/postgresql.conf .
 ```
 
-### Changing the configuration file
-Here
+Remember that `postgres` is the container name, and the dot in the end is the destiny folder.
 
-### Updating build & deployment files
-Here
+### Changing the configuration file
+Once you have the file, open up with your favourite text editor and search for `log_min_messages`.
+
+This line should be commented. Remove the first character (`#`) to enable it and update the value to `debug3`.
+
+PS: I tried with `debug3`, but feel free to pick another value like `debug4` or `debug5` if you want. I haven't tried `debug2` or `debug1`.
+
+Do the same change, now for the `log_min_error_statement`.
+
+Save and close the file.
+
+### Updating build & deployment file
+
+Getting the file updated is kind of tricky, because we need to change the file **before** the init script starts. First update your database repository adding the updated postgresql.conf configuration file, into the same directory you have the Dockerfile.
+
+Now add these two lines to your database `Dockerfile`:
+
+```sh
+COPY postgresql.conf /tmp/postgresql.conf
+COPY updateConfig.sh /docker-entrypoint-initdb.d/_updateConfig.sh
+```
+
+And create this `_updateConfig.sh` file on the same directory your `Dockefile`:
+
+```sh
+#!/usr/bin/env bash
+
+cat /tmp/postgresql.conf > /var/lib/postgresql/data/postgresql.conf
+```
+
+The name should start with underscore so it can run before all other scripts. And remember of making it executable with `chmod +x _updateConfig.sh`.
+
+Note: this tip came from this link: https://stackoverflow.com/a/46052380
 
 ### Deploying and following
-Here
+
+Now you can deploy your application the same way you usually do. Now you should be able to see more logs and messages on your database container.
 
 ## References
-Here
+
+- StackOverflow question: https://stackoverflow.com/questions/30848670/how-to-customize-the-configuration-file-of-the-official-postgresql-docker-image/46052380
+- Docker docs: https://docs.docker.com/engine/reference/commandline/cp/
