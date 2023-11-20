@@ -18,7 +18,7 @@ Welcome to the Evergreen Team Wiki!
 - Marsoleta, Michelly WLRS:EX - UX Designer (mmarsoleta)
 
 **Data & Database**
-- Sanchez, Thiago WLRS:EX - Data Engineer (thiagosanchezenc)
+- Santos, Marcio WLRS:EX - Data Engineer ([marcionemec-daitan](https://github.com/marcionemec-daitan))
 
 **Product Owner**
 - Donnelly, Sabina FOR:EX - Product Owner (SLDonnelly)
