@@ -16,11 +16,11 @@ These steps provide you with simple guide on how you can connect to the running 
 - Run the command: `oc project b9d53b-test`
 - Note that `b9d53b-test` is the SPAR TEST namespace code
 4. Find the running database pod (container)
-- Run the command: `oc get pods | grep nr-spar-backend-test-database | grep Running`
+- Run the command: `oc get pods | grep nr-spar-test-database | grep Running`
 - Where `nr-spar-backend-test-database` is the database container name
-- You should see an output similar to **nr-spar-backend-test-database-36-4qgbl**
+- You should see an output similar to **nr-spar-test-database-36-4qgbl**
 5. Start the Port Forwarding
-- Run the command: `oc port-forward nr-spar-backend-test-database-36-4qgbl 15432:5432`
+- Run the command: `oc port-forward nr-spar-test-database-36-4qgbl 15432:5432`
 - Where `nr-spar-backend-test-database-36-4qgbl` is the container name and `15432:5432` is the port mapping. We'll be mapping the port 15432 locally to the container port 5432. (If you like, you can map to `5432:5432`).
 6. Open up your Database tool, let's say DBeaver, and create a new connection
 - Hostname: `localhost`
