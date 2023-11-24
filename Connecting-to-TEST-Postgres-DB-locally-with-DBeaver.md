@@ -17,7 +17,7 @@ These steps provide you with simple guide on how you can connect to the running 
 - Note that `b9d53b-test` is the SPAR TEST namespace code
 4. Find the running database pod (container)
 - Run the command: `oc get pods | grep nr-spar-test-database | grep Running`
-- Where `nr-spar-backend-test-database` is the database container name
+- Where `nr-spar-test-database` is the database container name
 - You should see an output similar to **nr-spar-test-database-36-4qgbl**
 5. Start the Port Forwarding
 - Run the command: `oc port-forward nr-spar-test-database-36-4qgbl 15432:5432`
