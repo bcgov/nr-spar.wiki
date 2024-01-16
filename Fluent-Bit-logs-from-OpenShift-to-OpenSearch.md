@@ -765,3 +765,4 @@ docker run -ti --rm \
 - Good luck!
 
 (1) From IBM article: https://www.ibm.com/topics/observability
+(2) How to test with FunBucks: https://bcdevops.github.io/nr-apm-stack/#/testing
