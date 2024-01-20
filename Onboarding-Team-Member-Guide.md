@@ -10,7 +10,7 @@ When granting access, follow the [GitHub Access Control Policy](https://apps.nrs
 
 ### Github Project: 
 
-Invite to <(https://github.com/orgs/bcgov/projects/35)>
+Invite to [nr-spar project page.](https://github.com/orgs/bcgov/projects/35)<(https://github.com/orgs/bcgov/projects/35)>
 
 ### Confluence:
 
