@@ -21,17 +21,15 @@ Give our new team member access to edit needed confluence pages
 ### AWS: 
 Grant necessary access to our AWS workspace only if the new member will work with it. Need to follow the [AWS Access Control Policy](https://apps.nrs.gov.bc.ca/int/confluence/x/noTmCg) to understand which level of the access to grant. <only include this if you use it>
 Openshift: Depends on which project our new team member will work on, if need, grant necessary access (default edit access) to our <your openshift namespace>
-Meeting Invite
-Forward the meeting invitation to our new team member:
 
-### Daily Scrum
-[]Sprint planning, review, retrospective
-[]Backlog refinement
-[]Meetings for other services we use: Platform Community Meetup, Common Services Showcase Sprint Review, API Gateway Program Services Sprint Review <only include what your team need>
+### Team and organizational meetings: 
 
-Team support: 
-[]FDS regular meetup, service designer meetup, product owner meetup, etc.
-<any other meetings in your team>
+Forward invitations or add the new member to the following:
+
+* Daily Scrum: Sprint planning sessions, sprint reviews, retrospectives, backlog refinement.
+* Meetings for other services we use: Platform Community Meetup, Common Services Showcase Sprint Review, API Gateway Program Services Sprint Review 
+* Team support: FDS regular meetup, service designer meetup, product owner meetup, etc.
+
 
 Project and Resource Links:
 GitHub repositories: <link to your GitHub repos>
