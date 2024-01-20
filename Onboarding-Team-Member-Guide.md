@@ -4,17 +4,17 @@ Before granting any access, we need to identity our new team member's role (E.g.
 
 ### GitHub repository: 
 
-Grant necessary access to:
-
-https://github.com/orgs/bcgov/projects/35
+Grant necessary access to: https://github.com/bcgov/nr-spar
 
 When granting access, follow the [GitHub Access Control Policy](https://apps.nrs.gov.bc.ca/int/confluence/display/FSAST1/GitHub+Access+Control+Policy?src=contextnavpagetreemode) to understand which level of the access to grant. Grant access only to the application the new member will work on immediately. Access to other repositories can be added later when the work starts.
 
-### Github Project: Invite to <[your project management too](https://github.com/orgs/bcgov/projects/35)l>
+### Github Project: 
+
+Invite to <(https://github.com/orgs/bcgov/projects/35)>
 
 ### Confluence:
 
-Add the new team member's contact information to the Team Evergreen confluence page
+Add the new team member's contact information to the [Team Evergreen confluence page](https://apps.nrs.gov.bc.ca/int/confluence/display/FSADT2)
 
 Give our new team member access to edit needed confluence pages
 
