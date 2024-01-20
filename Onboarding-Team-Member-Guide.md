@@ -31,9 +31,10 @@ Forward invitations or add the new member to the following:
 * Team support: FDS regular meetup, service designer meetup, product owner meetup, etc.
 
 
-Project and Resource Links:
-GitHub repositories: <link to your GitHub repos>
-Figma Design: [<](https://www.figma.com/file/5BnF5T2ncoZVpSbCbj30Mr/FAM-mockups?node-id=348%3A137236&mode=dev)link to your Figma Design>
+### Project and Resource Links:
+
+Figma Design: 
+
 AWS workspace login console: https://login.nimbus.cloud.gov.bc.ca/api <only include this if you use it>
 <Zenhub board/Jira board/Github project board link>
 Openshift login console: https://console.apps.silver.devops.gov.bc.ca/
