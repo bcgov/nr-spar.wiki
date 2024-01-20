@@ -4,7 +4,7 @@
 * Features are designed using Figma so that the behavior can be clearly understood by the development team.
 * Features are designed using the FDS Design System which has been created with security concerns in mind.
 * During design, the security and privacy requirements for a feature are specified so that the developers are not required to make assumptions.
-* Features are defined and designed as stories in <your project management tool, Zenhub/Jira/Github Project>. 
+* Features are defined and designed as stories in <[Github Projects](https://github.com/orgs/bcgov/projects/35)>. 
 * During backlog refinement, the team has the opportunity to ask questions and fully understand the intent and the technical challenges of the features. * Security considerations are discussed as a team before development begins.
 * Changes impacting privacy and/or security will trigger an update to the project's PIA and STRA. Periodically, the updated PIA and STRA will be submitted for review by privacy and security analysts for updated approval.
 * Logging requirements are specified as part of new features when necessary.
@@ -34,7 +34,7 @@
 
 ### Environment & Release Management:
 
-See <link to your environment and release management> for the implementation details and the process details.
+See the [nr-spar repo](https://github.com/bcgov/nr-spar) for the implementation details and the process details.
 
 * Environments will be managed by triggering GitHub Actions and Terraform jobs.
 * Each environment has its own set of secrets. It is not possible to successfully deploy to these environments without knowing the appropriate secrets. * * Only the GitHub administrator for the repository can change the secrets, and the values can never be retrieved.
