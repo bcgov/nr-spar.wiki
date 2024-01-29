@@ -2,6 +2,7 @@ Welcome to Evergreen Team Wiki page.
 
 ## Database
 - [Connect to TEST Postgres DB locally with DBeaver](https://github.com/bcgov/nr-spar/wiki/Connecting-to-TEST-Postgres-DB-locally-with-DBeaver)
+- [New SPAR tables explained](https://github.com/bcgov/nr-spar/wiki/New-SPAR-tables-explained)
 
 ## Scrum
 - [Story Points Estimation Chart](https://github.com/bcgov/nr-spar/wiki/Story-Points-Estimation-Chart)
