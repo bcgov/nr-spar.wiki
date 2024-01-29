@@ -18,22 +18,33 @@
 
 ### Seedlot Tables
 1. **seedlot** table
-- Main table for a Seedlot
-- Created when the users clicks "Create seedlot number"
-- Updated when the user submit or modify the seedlot form.
+- Main table for a Seedlot;
+- Created when the users clicks "Create seedlot number";
+- Updated when the user submit or modify the seedlot form;
 
 2. **seedlot_collection_method** table
-- Holds all collection methods selected by the user in the Seedlot registration form step 1 to a particular seedlot.
-- I.e.: Aerial clipping/topping, Climbing, felled trees
+- Holds all collection methods selected by the user in the Seedlot registration form step 1 to a particular seedlot;
+- I.e.: Aerial clipping/topping, Climbing, felled trees;
+- This is a one-to-many relationship. One Seedlot can have multiple collection methods;
 
 3. **seedlot_genetic_worth** table
-- Holds all Genetic Worth to a particular seedlot.
-- This table stores **calculated** values for the seedlot, breeding values for each trait
-- The calculation happens once the user submit the CSV with pollen and cone count and hits the "Calculate Genetic worth and Effective populations values" button.
-- This table is populated when the user subbmit the form or modify it, not after the calculations.
+- Holds all Genetic Worth to a particular seedlot, given its species;
+- This table stores **calculated** values for the seedlot, breeding values for each trait;
+- The calculation happens once the user submit the CSV with pollen and cone count and hits the "Calculate Genetic worth and Effective populations values" button;
+- This table is populated when the user submits the form or modifies it, not after the calculations;
 
-4. seedlot_orchard (data from **user**)
-5. seedlot_owner_quantity (data from **user**)
+4. **seedlot_orchard** table
+- Holds all Orchard ID to a particular seedlot;
+- This is a one-to-one relationship. One seedlot can have only one Orchard ID connection;
+- This table is populated when the user submits the form or modifies it;
+- This table is populated with information provided by the user on the Seedlot registration form step 4;
+
+5. **seedlot_owner_quantity**
+- Holds one or more Ownership tied to a particular seedlot.
+- This is a one-to-many relationship. One seedlot can have multiple owners.
+- This table is populated with information provided by the user on the Seedlot registration form step 2;
+- This table is populated when the user submits the form or modifies it;
+
 6. seedlot_parent_tree (data comes from **user's CSV**)
 7. seedlot_parent_tree_gen_qlty (data from **user**, combined with data from **Oracle**)
 8. seedlot_parent_tree_smp_mix (data from **user**, combined with data from **Oracle**)
