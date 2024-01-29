@@ -45,8 +45,29 @@
 - This table is populated with information provided by the user on the Seedlot registration form step 2;
 - This table is populated when the user submits the form or modifies it;
 
-6. seedlot_parent_tree (data comes from **user's CSV**)
-7. seedlot_parent_tree_gen_qlty (data from **user**, combined with data from **Oracle**)
+6. **seedlot_parent_tree** table
+- Holds information for each parent tree related to a seedlot;
+- They are:
+  - `parent_tree_id` the parent tree ID;
+  - `cone_count` the number of cones counted or estimated from the Parent Tree. Populated **from the user's CSV**;
+  - `pollen_count` the number of pollen counted or estimated from the Parent Tree. Populated **from the user's CSV**;
+  - `smp_success_pct` the estimated success (percent) of the supplemental mass pollination mix on the Parent Trees. Populated **from the user's CSV**;
+  - `non_orchard_pollen_contam_pct` the percentage of non-orchard pollen contamination. Populated **from the user's CSV**;
+- This table is populated with information provided by the user's CSV on the Seedlot registration form step 5;
+- This table is populated when the user submits the form or modifies it;
+
+7. **seedlot_parent_tree_gen_qlty** table
+- Holds information for each parent tree related to a seedlot;
+- This table stores the same information as of Oracle. They are being replicated for normalization and a better understanding;
+- They are:
+  - `parent_tree_id` the parent tree ID;
+  - `genetic_type_code` comparative measure of genetic value. It cab ne one of: BV (Breeding Value) and CV (Clonal Value).
+  - `genetic_worth_code` trait code. E.g.: WWD, GVO.
+  - `genetic_quality_value` The Genetic Quality value based on the test assessment for a Parent Tree.
+- PS: both columns `estimated_ind` and `untested_ind` are not displayed to the user.
+- This table is populated with information from the Oracle database;
+- This table is populated when the user submits the form or modifies it;
+
 8. seedlot_parent_tree_smp_mix (data from **user**, combined with data from **Oracle**)
 9. seedlot_seed_plan_zone (data from **calculations**, after form submission)
 10. seedlot_smp_mix (data from **calculation - SPZ**)
