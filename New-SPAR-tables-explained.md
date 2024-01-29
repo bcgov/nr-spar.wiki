@@ -17,9 +17,21 @@
 1. active_orchard_spu
 
 ### Seedlot Tables
-1. seedlot (data from **user**)
-2. seedlot_collection_method (data from **user**)
-3. seedlot_genetic_worth (data from **user**, combined with data from **Oracle**)
+1. **seedlot** table
+- Main table for a Seedlot
+- Created when the users clicks "Create seedlot number"
+- Updated when the user submit or modify the seedlot form.
+
+2. **seedlot_collection_method** table
+- Holds all collection methods selected by the user in the Seedlot registration form step 1 to a particular seedlot.
+- I.e.: Aerial clipping/topping, Climbing, felled trees
+
+3. **seedlot_genetic_worth** table
+- Holds all Genetic Worth to a particular seedlot.
+- This table stores **calculated** values for the seedlot, breeding values for each trait
+- The calculation happens once the user submit the CSV with pollen and cone count and hits the "Calculate Genetic worth and Effective populations values" button.
+- This table is populated when the user subbmit the form or modify it, not after the calculations.
+
 4. seedlot_orchard (data from **user**)
 5. seedlot_owner_quantity (data from **user**)
 6. seedlot_parent_tree (data comes from **user's CSV**)
