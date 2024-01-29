@@ -27,14 +27,21 @@
 - I.e.: Aerial clipping/topping, Climbing, felled trees;
 - This is a one-to-many relationship. One Seedlot can have multiple collection methods;
 
-### 3. seedlot_orchard
+### 3. seedlot_owner_quantity
+- Seedlot x Owner relationship
+- Holds one or more Ownership tied to a particular seedlot.
+- This is a one-to-many relationship. One seedlot can have multiple owners.
+- This table is populated with information provided by the user on the Seedlot registration form step 2;
+- This table is populated when the user submits the form or modifies it;
+
+### 4. seedlot_orchard
 - Seedlot x Orchard relationship
 - Holds all Orchard ID to a particular seedlot;
 - This is a one-to-one relationship. One seedlot can have only one Orchard ID connection;
 - This table is populated when the user submits the form or modifies it;
 - This table is populated with information provided by the user on the Seedlot registration form step 4;
 
-### 4. seedlot_parent_tree
+### 5. seedlot_parent_tree
 - Seedlot x Parent Tree relationship
 - Holds information for each parent tree related to a seedlot;
 - They are:
@@ -46,13 +53,13 @@
 - This table is populated with information provided by the user's CSV on the Seedlot registration form step 5;
 - This table is populated when the user submits the form or modifies it;
 
-### 5. seedlot_parent_tree_gen_qlty
+### 6. seedlot_parent_tree_gen_qlty
 - Seedlot x Parent Tree x Genetic Quality breeding value relationship
 - Holds information for each parent tree related to a seedlot;
 - All parent trees that contributed to the seedlot Genetic Quality;
 - All parent trees in this table should be **INSIDE** the Orchard;
 - All parent trees present in the Seedlot registration form step 5, tabs 1 and 2.
-- This table stores the same information as of Oracle. They are being replicated for normalization and better understanding;
+- This table stores the same information as of Oracle. They are being replicated for ETL purposes;
 - They are:
   - `parent_tree_id` the parent tree ID;
   - `genetic_type_code` comparative measure of genetic value. It cab ne one of: BV (Breeding Value) and CV (Clonal Value).
@@ -62,7 +69,7 @@
 - This table is populated with information from the **Oracle** database, when the user fills in the Orchard ID;
 - This table is populated when the user submits the form or modifies it;
 
-### 6. smp_mix
+### 7. smp_mix
 - Seedlot x Parent Tree x SMP Mix relationship
 - Holds information for each parent tree related to a seedlot;
 - All parent trees that contributed to the seedlot SMP Mix;
@@ -75,36 +82,47 @@
   - `proportion` calculated after any changes in this table.
 - This table is populated when the user submits the form or modifies it;
 
-### 7. smp_mix_gen_qlty
+### 8. smp_mix_gen_qlty
 - Seedlot x Parent Tree x SMP Mix breeding value relationship
 - Holds information for each parent tree related to a seedlot;
 - All parent trees that contributed to the seedlot SMP Mix;
 - It may contains parent tree **OUTSIDE** the Orchard;
-- This table stores the same information as of Oracle. They are being replicated for normalization and better understanding;
+- This table stores the same information as of Oracle. They are being replicated for ETL purposes;
 - They are:
   - `parent_tree_id` the parent tree ID;
   - `genetic_type_code` comparative measure of genetic value. It cab ne one of: BV (Breeding Value) and CV (Clonal Value).
-  - `genetic_worth_code` trait code **related to the GENETIC VALUE**. E.g.: WWD, GVO.
+  - `genetic_worth_code` trait code **related to the SMP MIX VALUE**. E.g.: WWD, GVO.
   - `genetic_quality_value` The SMP Mix breeding value based on the test assessment for a Parent Tree.
 
-
-### 8. seedlot_parent_tree_smp_mix
+### 9. seedlot_parent_tree_smp_mix
+- Seedlot x Parent Tree x SMP Mix breeding value relationship
 - Holds information for each parent tree related to a seedlot;
-- How is `seedlot_parent_tree_smp_mix` different than `seedlot_parent_tree_gen_qlty`
+- All parent trees that contributed to the seedlot SMP Mix;
+- All parent trees in this table should be **INSIDE** the Orchard;
+- All parent trees present in the Seedlot registration form step 5, tab 3.
+- This table stores the same information as of Oracle. They are being replicated for ETL purposes;
+- They are:
+  - `parent_tree_id` the parent tree ID;
+  - `genetic_type_code` comparative measure of genetic value. It cab ne one of: BV (Breeding Value) and CV (Clonal Value).
+  - `genetic_worth_code` trait code **related to the SMP MIX VALUE**. E.g.: WWD, GVO.
+  - `genetic_quality_value` The SMP Mix breeding value based on the test assessment for a Parent Tree.
+- This table is populated with information from the **Oracle** database, when the user fills in the Orchard ID;
+- This table is populated when the user submits the form or modifies it;
 
---
-### 9. seedlot_genetic_worth
-- Holds all Genetic Worth to a particular seedlot, given its species;
-- This table stores **calculated** values for the seedlot, breeding values for each trait;
+### 10. seedlot_genetic_worth
+- Holds all breeding values for the Genetic Worth to a particular seedlot, given its species;
+- This table stores **calculated** values for the seedlot, Genetic Quality breeding values for each trait, from tabs 1 and 2;
 - The calculation happens once the user submit the CSV with pollen and cone count and hits the "Calculate Genetic worth and Effective populations values" button;
 - This table is populated when the user submits the form or modifies it, not after the calculations;
 
-### 8. seedlot_owner_quantity
-- Holds one or more Ownership tied to a particular seedlot.
-- This is a one-to-many relationship. One seedlot can have multiple owners.
-- This table is populated with information provided by the user on the Seedlot registration form step 2;
-- This table is populated when the user submits the form or modifies it;
+### 11. seedlot_smp_mix
+- Holds all breeding values for the SMP Mix to a particular seedlot, given its species;
+- This table stores **calculated** values for the seedlot, SMP Mix breeding values for each trait, from tab 3;
+- The calculation happens once the user submit the CSV with pollen and cone count and hits the "Calculate Genetic worth and Effective populations values" button;
+  - **Where's this button? Maybe we need to created it!?**
+- This table is populated when the user submits the form or modifies it, not after the calculations;
 
-10. seedlot_seed_plan_zone (data from **calculations**, after form submission)
-11. seedlot_smp_mix (data from **calculation - SPZ**)
-
+### 12. seedlot_seed_plan_zone
+- Hold the Seedlot code describing the Seedlot Planning Zone;
+- This table is populated automatically when the user submits the form or modifies it;
+- This table value it's not displayed to the user;
