@@ -1,51 +1,52 @@
-### Support the user
-1. favourite_activity
-2. seedlot_registration_a_class_save
-3. user_profile
+## Support the user
+1. `favourite_activity` table
+2. `seedlot_registration_a_class_save` table
+3. `user_profile` table
 
-### Code Tables
-1. cone_collection_method_code
-2. gametic_methodology_list
-3. genetic_class_code
-4. genetic_worth_code
-5. method_of_payment_code
-6. seedlot_source_list
-7. seedlot_status_list
+## Code Tables
+1. `cone_collection_method_code` table
+2. `gametic_methodology_list` table
+3. `genetic_class_code` table
+4. `genetic_worth_code` table
+5. `method_of_payment_code` table
+6. `seedlot_source_list` table
+7. `seedlot_status_list` table
 
 
-### New Orchard x SPU Relationship (one-to-one)
-1. active_orchard_spu
+## New Orchard x SPU Relationship (one-to-one)
+1. `active_orchard_spu` table
 
-### Seedlot Tables
-1. **seedlot** table
+## Seedlot Tables
+
+### 1. seedlot
 - Main table for a Seedlot;
-- Created when the users clicks "Create seedlot number";
+- Created when the users clicks the "Create seedlot number" button;
 - Updated when the user submit or modify the seedlot form;
 
-2. **seedlot_collection_method** table
+### 2. seedlot_collection_method
 - Holds all collection methods selected by the user in the Seedlot registration form step 1 to a particular seedlot;
 - I.e.: Aerial clipping/topping, Climbing, felled trees;
 - This is a one-to-many relationship. One Seedlot can have multiple collection methods;
 
-3. **seedlot_genetic_worth** table
+### 3. seedlot_genetic_worth
 - Holds all Genetic Worth to a particular seedlot, given its species;
 - This table stores **calculated** values for the seedlot, breeding values for each trait;
 - The calculation happens once the user submit the CSV with pollen and cone count and hits the "Calculate Genetic worth and Effective populations values" button;
 - This table is populated when the user submits the form or modifies it, not after the calculations;
 
-4. **seedlot_orchard** table
+### 4. seedlot_orchard
 - Holds all Orchard ID to a particular seedlot;
 - This is a one-to-one relationship. One seedlot can have only one Orchard ID connection;
 - This table is populated when the user submits the form or modifies it;
 - This table is populated with information provided by the user on the Seedlot registration form step 4;
 
-5. **seedlot_owner_quantity**
+### 5. seedlot_owner_quantity
 - Holds one or more Ownership tied to a particular seedlot.
 - This is a one-to-many relationship. One seedlot can have multiple owners.
 - This table is populated with information provided by the user on the Seedlot registration form step 2;
 - This table is populated when the user submits the form or modifies it;
 
-6. **seedlot_parent_tree** table
+### 6. seedlot_parent_tree
 - Holds information for each parent tree related to a seedlot;
 - They are:
   - `parent_tree_id` the parent tree ID;
@@ -56,7 +57,7 @@
 - This table is populated with information provided by the user's CSV on the Seedlot registration form step 5;
 - This table is populated when the user submits the form or modifies it;
 
-7. **seedlot_parent_tree_gen_qlty** table
+### 7. seedlot_parent_tree_gen_qlty
 - Holds information for each parent tree related to a seedlot;
 - This table stores the same information as of Oracle. They are being replicated for normalization and a better understanding;
 - They are:
