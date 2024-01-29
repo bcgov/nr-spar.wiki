@@ -59,17 +59,20 @@
 
 ### 7. seedlot_parent_tree_gen_qlty
 - Holds information for each parent tree related to a seedlot;
-- This table stores the same information as of Oracle. They are being replicated for normalization and a better understanding;
+- This table stores the same information as of Oracle. They are being replicated for normalization and better understanding;
 - They are:
   - `parent_tree_id` the parent tree ID;
   - `genetic_type_code` comparative measure of genetic value. It cab ne one of: BV (Breeding Value) and CV (Clonal Value).
   - `genetic_worth_code` trait code. E.g.: WWD, GVO.
   - `genetic_quality_value` The Genetic Quality value based on the test assessment for a Parent Tree.
 - PS: both columns `estimated_ind` and `untested_ind` are not displayed to the user.
-- This table is populated with information from the Oracle database;
+- This table is populated with information from the **Oracle** database, when the user fills in the Orchard ID;
 - This table is populated when the user submits the form or modifies it;
 
-8. seedlot_parent_tree_smp_mix (data from **user**, combined with data from **Oracle**)
+### 8. seedlot_parent_tree_smp_mix (data from **user**, combined with data from **Oracle**)
+- Holds information for each parent tree related to a seedlot;
+- How is `seedlot_parent_tree_smp_mix` different than `seedlot_parent_tree_gen_qlty`
+
 9. seedlot_seed_plan_zone (data from **calculations**, after form submission)
 10. seedlot_smp_mix (data from **calculation - SPZ**)
 11. smp_mix (data from **user**)
