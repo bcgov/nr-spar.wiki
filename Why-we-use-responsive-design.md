@@ -45,7 +45,12 @@ A study by Akamai found that 53% of mobile users abandon a site if it takes more
 These are some of the benefits of using responsive design, and why Forestry Digital Services (FDS) development teams incorporate responsive design into our application and service delivery.
 
 ### Screen width breakpoints currently supported:
-
+* Small: 320 px
+* Medium: 672 px
+* Large: 1056 px
+* Extra-large: 1312 px
+* Maximum: 1584 px
+* Maximum Plus: 1784 px
 
 Learn more about responsive design by clicking on the resources below:
 
