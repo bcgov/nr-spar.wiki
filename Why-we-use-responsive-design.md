@@ -52,7 +52,7 @@ These are some of the benefits of using responsive design, and why Forestry Digi
 * Maximum: 1584 px
 * Maximum Plus: 1784 px
 
-Learn more about responsive design by clicking on the resources below:
+### Learn more about responsive design by clicking on the resources below:
 
 [Responsive Design: Best Practices](https://www.interaction-design.org/literature/article/responsive-design-let-the-device-do-the-work) – Interactive Design Foundation
 
