@@ -1,4 +1,3 @@
-# Why we use responsive design
 The Seed Planning and Registry (SPAR) application modernization team uses a responsive design approach when creating screen layouts.
 
 Responsive design refers to building applications that can adapt and provide a consistent user experience across various devices and screen sizes. In practice, it involves a strategic mix of flexible grids and layouts, images, and Cascading Style Sheet (CSS) media queries.
