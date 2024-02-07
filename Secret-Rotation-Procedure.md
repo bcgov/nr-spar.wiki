@@ -3,7 +3,7 @@ The purpose of this procedure is to periodically rotate (change) secrets like pa
 
 It is recommended, when supported by technology, to use automatic secret rotation and thus avoid the need for manual rotation on a periodic basis. There still needs to be a way to trigger the automatic rotation on-demand, or do it manually.
 
-**Trigger**: the policy in <link to your secret rotation policy> defines when this procedure should be initiated - either periodically, or on-demand.
+**Trigger**: the [policy](https://github.com/bcgov/nr-spar/wiki/Secret-Rotation-Policy) defines when this procedure should be initiated - either periodically, or on-demand.
 
 **Outcome**: a secret value is changed and SPAR (new) continues to function properly.
 
