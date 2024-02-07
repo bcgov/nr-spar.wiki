@@ -18,3 +18,14 @@ OC_TOKEN | The token for accessing OpenShift | CI/CD | Y
 SONAR_BACKEND | The token for SonarCloud report on back-end | CI/CD | Y
 SONAR_FRONTEND | The token for SonarCloud report on front-end | CI/CD | Y
 SONAR_ORACLE_API | The token for SonarCloud report on Oracle API | CI/CD | Y
+
+
+# Access secrets value
+1. Head over to the [Vault](https://vault.developer.gov.bc.ca/), get more info [here](https://docs.developer.gov.bc.ca/vault-getting-started-guide/#log-in-to-vault-ui).
+2. Login 
+    - In the namespace, type in `platform-services`
+    - Select `OIDC` as the method
+    - then put `b9d53b` as your role
+3. Once logged in, select `b9d53b-prod/` under the Secret Engines
+4. In there you'll find `GitHub-Actions-Secrets`
+5. 🤫
