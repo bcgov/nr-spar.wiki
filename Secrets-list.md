@@ -11,8 +11,8 @@ AWS_ACCESS_KEY_SECRET | Specifies the secret key associated with the access key.
 AWS_ES_ROLE |  Specifies the IAM role that should be assumed when interacting with Amazon Elasticsearch Service|  Fluentbit | N
 AWS_KINESIS_ROLE_ARN | Specifies the IAM role ARN that should be assumed when interacting with Amazon Kinesis services|  Fluentbit | N
 AWS_KINESIS_STREAM | Specifies the name or ARN of an Amazon Kinesis data stream |  Fluentbit | N
-CYPRESS_USERNAME | The test IDIR account username |  Front-end | N
-CYPRESS_PASSWORD | The test IDIR account password | Front-end | Y
+CYPRESS_USERNAME | The test BCeID account username |  Front-end | N
+CYPRESS_PASSWORD | The test BCeID account password | Front-end | Y
 DB_USER | The Postgres database username | Back-end | N
 DB_PASSWORD | The Postgres database password | Back-end | Y
 ORACLE_PASSWORD | Password to access the Oracle DB | Back-end (Oracle) |  Y
