@@ -1,4 +1,4 @@
-# Secrets
+# List
 This page details the list of secrets that the SPAR apps uses on the front-end and back-end.
 
 Although some of the values aren't strictly secrets but rather usernames, it is still a good practice to obscure the information.
