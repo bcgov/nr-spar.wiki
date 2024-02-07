@@ -8,7 +8,6 @@ Secrets | Description | Used for | Rotation?
 -- | -- | -- | -- |
 AWS_ACCESS_KEY_ID | Specifies an AWS access key associated with an IAM account. | Fluentbit | N 
 AWS_ACCESS_KEY_SECRET | Specifies the secret key associated with the access key. This is essentially the "password" for the access key. | Fluentbit | Y
-AWS_ES_ROLE |  Specifies the IAM role that should be assumed when interacting with Amazon Elasticsearch Service|  Fluentbit | N
 AWS_KINESIS_ROLE_ARN | Specifies the IAM role ARN that should be assumed when interacting with Amazon Kinesis services|  Fluentbit | N
 AWS_KINESIS_STREAM | Specifies the name or ARN of an Amazon Kinesis data stream |  Fluentbit | N
 CYPRESS_USERNAME | The test BCeID account username |  Front-end | N
