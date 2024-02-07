@@ -14,5 +14,6 @@ Welcome to Evergreen Team Wiki page.
 
 ## Security 
 ### Secrets
-- [Secrets list](https://github.com/bcgov/nr-spar/wiki/Secrets-list)
+- [Secret Rotation Policy](https://github.com/bcgov/nr-spar/wiki/Secret-Rotation-Policy)
 - [Secret Rotation Procedure](https://github.com/bcgov/nr-spar/wiki/Secret-Rotation-Procedure)
+- [Secrets list](https://github.com/bcgov/nr-spar/wiki/Secrets-list)
