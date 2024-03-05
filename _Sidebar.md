@@ -2,6 +2,7 @@ Welcome to Evergreen Team Wiki page.
 ## Home
 - [Problem Statement and Goals](https://github.com/bcgov/nr-spar/wiki/Problem-Statement-and-Goals)
 - [Architecture](https://github.com/bcgov/nr-spar/wiki/Architecture)
+- [Pull Request Guideline](https://github.com/bcgov/nr-spar/wiki/Pull-Request-Guideline)
 
 ## Database
 - [Connect to TEST Postgres DB locally with DBeaver](https://github.com/bcgov/nr-spar/wiki/Connecting-to-TEST-Postgres-DB-locally-with-DBeaver)
