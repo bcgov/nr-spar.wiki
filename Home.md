@@ -6,10 +6,9 @@ Welcome to the Evergreen Team Wiki!
 ### Project Board
 - https://github.com/orgs/bcgov/projects/35
 
-### Teammembers
+### Team members
 **Developers**
 - de Campos, Ricardo WLRS:EX - Full Stack Developer (rmcampos)
-- Alves, Arthur LWRS:IN - Frontend Developer (ArthurEncr)
 - Gaseta, Matheus WLRS:EX - Full Stack Developer (mgaseta)
 - Yu, Craig WLRS:EX - Full Stack Developer (craigyu)
 
