@@ -18,11 +18,8 @@ Add the new team member's contact information to the [Team Evergreen confluence 
 
 Give our new team member access to edit needed confluence pages
 
-### AWS: 
-Grant necessary access to our AWS workspace only if the new member will work with it. Need to follow the [AWS Access Control Policy](https://apps.nrs.gov.bc.ca/int/confluence/x/noTmCg) to understand which level of the access to grant. <only include this if you use it>
-Openshift: Depends on which project our new team member will work on, if need, grant necessary access (default edit access) to our <your openshift namespace>
-
 ### OpenShift:
+Depends on which project our new team member will work on, if need, grant necessary access (default edit access) to our <your openshift namespace>
 
 ### Team and organizational meetings: 
 
