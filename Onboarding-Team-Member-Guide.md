@@ -22,6 +22,8 @@ Give our new team member access to edit needed confluence pages
 Grant necessary access to our AWS workspace only if the new member will work with it. Need to follow the [AWS Access Control Policy](https://apps.nrs.gov.bc.ca/int/confluence/x/noTmCg) to understand which level of the access to grant. <only include this if you use it>
 Openshift: Depends on which project our new team member will work on, if need, grant necessary access (default edit access) to our <your openshift namespace>
 
+###OpenShift
+
 ### Team and organizational meetings: 
 
 Forward invitations or add the new member to the following:
