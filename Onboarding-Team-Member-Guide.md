@@ -34,9 +34,9 @@ Forward invitations or add the new member to the following:
 
 ### Project and Resource Links:
 
-**Figma Design: **
+**Figma Design:**
 
-**Github project board link: ** https://github.com/orgs/bcgov/projects/35
+**Github project board link:** https://github.com/orgs/bcgov/projects/35
 
 **Openshift login console:** https://console.apps.silver.devops.gov.bc.ca/
 
