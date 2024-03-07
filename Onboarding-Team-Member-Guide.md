@@ -16,10 +16,12 @@ Invite to [nr-spar project page.](https://github.com/orgs/bcgov/projects/35)
 
 Add the new team member's contact information to the [Team Evergreen confluence page](https://apps.nrs.gov.bc.ca/int/confluence/display/FSADT2)
 
-Give our new team member access to edit needed confluence pages
+Give our new team member access to edit needed confluence pages.
 
 ### OpenShift:
-Depends on which project our new team member will work on, if need, grant necessary access (default edit access) to our <your openshift namespace>
+
+The SPAR project requires access (default edit access) to b9d53b-dev for test namespace
+b9d53b-prod for prod namespace in OpenShift. 
 
 ### Team and organizational meetings: 
 
@@ -32,13 +34,15 @@ Forward invitations or add the new member to the following:
 
 ### Project and Resource Links:
 
-Figma Design: 
+**Figma Design: **
 
-AWS workspace login console: https://login.nimbus.cloud.gov.bc.ca/api <only include this if you use it>
-<Zenhub board/Jira board/Github project board link>
-Openshift login console: https://console.apps.silver.devops.gov.bc.ca/
-Rocket chat support channel: https://chat.developer.gov.bc.ca/, #developers-how-to, #aws-how-to, more channel please see the image
+**Github project board link: ** https://github.com/orgs/bcgov/projects/35
 
-Technical Walkthrough:
-Local development environment setup: follow the readme in each project, if have any questions, could reach out to our team members
+**Openshift login console:** https://console.apps.silver.devops.gov.bc.ca/
+
+**Rocket chat support channel:** https://chat.developer.gov.bc.ca/, #developers-how-to, #aws-how-to, #sso, #devops-operations, #devops-alerts
+
+## Technical Walkthrough:
+
+**Local development environment setup:** follow the readme in each project, if have any questions, could reach out to our team members
 <any other walkthrough for your team>
