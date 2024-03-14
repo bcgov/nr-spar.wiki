@@ -1,15 +1,14 @@
 ## Problem Statement:
 
-The original Seed Planning and Registry (SPAR) was deployed into Production in 2003. SPAR is the Ministry of Forests' online tree seed registry. It allows users to:
-
-* Order seeds or seedlings, request cone and seed processing, and seed testing
-* Enter and update information about their seedlots, orchards, and parent trees, and
-* Generate reports about seedling requests, and the seedlot inventory.
-
-SPAR supports reforestation, forest and ecosystem rehabilitation and wildfire recovery and maintains the province’s tree seed inventory valued at over $110 million. SPAR connects the demand for seedling by Forest Harvesters and Tree Planting companies with the supply of seedlings grown by Nurseries within BC, Canada, and North America, in a centralized and monitored marketplace.  SPAR allows the Ministry to ensure the supply of tree seedlings meets the reforestation and provide supporting data to the Climate-based seed transfer system used by the forest Improvement and Research Management Branch and Forest Genetics Council of BC. 
-SPAR is designed around [Climate Based Seed Transfer (CBST)](https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/tree-seed/seed-planning-use/climate-based-seed-transfer) to help forests adapt to climate change. SPAR guides users through the selection of suitable seedlots using the transfer rules found in the [Chief Forester’s Standards for Seed Use](https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/tree-seed/legislation-standards/chief-forester-s-standards-for-seed-use).
-SPAR is one of the first applications to undergo modernization under the Forestry Digital Services Modernization Project (FDS). SPAR is a complex application consisting of over 150 screens with internal dependencies and external dependencies (such as other FDS applications). Additionally, SPAR has numerous different user groups with varying business needs. 
-Modernization will occur in an incremental and phased approach in which impacted user groups will be reached out to for discovery interviews, prototyping, usability testing, and user acceptance testing.  
+The Seed Planning and Registry (SPAR) provides the centralized management of the Province's Tree Seedlings supply used to support reforestation requirements. SPAR supports reforestation, forest and ecosystem rehabilitation and wildfire recovery and maintains the province’s tree seed inventory valued at over $100 million. 
+ SPAR connects the inventory of tree seeds managed by the Tree Seed Center with the Forestry Companies need for seedlings and the Forestry Nurseries that grow them to seedlings ready for planting.  SPAR allows the Ministry to ensure the multi-year supply of tree seedlings meets the reforestation and provide supporting data to the Climate-based seed transfer system used by the Forest Improvement and Research Management Branch and Forest Genetics Council of BC.
+Use of this service is required for Forest Sector companies operating in BC to meet their regulatory obligation. While most client organizations are located within BC, to meet capacity requirements some BC Forestry companies and Forestry Nurseries as well as are located in other parts of Canada and in the USA.
+SPAR is designed around [Climate Based Seed Transfer (CBST)](https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/tree-seed/seed-planning-use/climate-based-seed-transfer) to help forests adapt to climate change. SPAR guides users through the selection of suitable seedlots using the transfer rules found in the [Chief Forester’s Standards for Seed Use](https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/tree-seed/legislation-standards/chief-forester-s-standards-for-seed-use).   This supports the selection of the appropriate species and variety of tree seedling for the planting location considering factors such as biodiversity and climate-change resilience.
+The original Seed Planning and Registry (SPAR) entered production in 2003. SPAR its users to:
+•	Order seeds or seedlings, request cone and seed processing, and seed testing
+•	Invoice customers for seed orders.
+•	Enter and update information about their seedlots, orchards, and parent trees, and
+•	Generate reports about seedling requests, and the seedlot inventory to stakeholders including First Nations, government and non-government organizations, wood lot owners, and research scientists as part of their environmental, regulatory, and economic management efforts.  
 
 ## Interested parties:
 * Forestry nurseries (both Canada and the US)
