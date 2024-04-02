@@ -1,7 +1,8 @@
 This page aims to help you **clone** and **build** legacy SPAR locally.
 
 # Requirements for cloning
-- The git-svn plugin installed on your computer;
+- The git-svn plugin installed on your computer (Docs [here](https://git-scm.com/docs/git-svn))
+  - If you're on Apple Mac iOS, you may find this helpful: https://stackoverflow.com/questions/60869682/git-svn-is-not-a-git-command-mac
 - Access to SPAR SVN trunk with your IDIR;
 - The VPN connected;
 
