@@ -85,6 +85,10 @@ BigDecimal y = new BigDecimal(String.valueOf(StringmyPoint.getY()));
 BigDecimal z = new BigDecimal(String.valueOf(StringmyPoint.getZ()));
 ```
 
+Here's how a Point gets stored on the database:
+![image](https://github.com/bcgov/nr-spar/assets/2219519/c1844ea4-d752-4c36-b0e2-31b1f66b7aa5)
+
+
 ### Notes
 - No `wrap` or `unwrap` methods are needed (marshall and unmarshall). Hibernate dependency handles everythind for you :)
 - Geometry types were not covered here, but you can explore methods by yourself. Just deep dive into the `GeometryFactory` Java class.
