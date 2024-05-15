@@ -23,7 +23,7 @@ To reduce the string manipulation gymnastic needed when working with user id, Te
 
 Examples:
 - `IDIR\GROOT` -> `IDIR@GROOT`
-- `BCEIDBUSINESS\SNOOP` -> `BCEIDBUSINESS@SNOOP`
+- `BCEID\SNOOP` -> `BCEIDBUSINESS@SNOOP`
 
 ## Note
 Ideally it is better to store user ids as they are provided by FAM, such as `oaisdoigfnad@idir`.
