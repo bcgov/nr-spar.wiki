@@ -90,7 +90,7 @@ Here's how a Point gets stored on the database:
 
 
 ### Notes
-- No `wrap` or `unwrap` methods are needed (marshall and unmarshall). Hibernate dependency handles everythind for you :)
+- No `wrap` or `unwrap` methods are needed (marshall and unmarshall). Hibernate dependency handles everything :)
 - Geometry types were not covered here, but you can explore methods by yourself. Just deep dive into the `GeometryFactory` Java class.
 
 ### Rerefences
