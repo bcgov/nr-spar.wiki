@@ -4,10 +4,12 @@ This page contains steps and code samples to get you started with PostgreSQL + t
 ### The basics - Database
 - **PostGIS Docker Image**: We have `postgis/postgis:15-master`
 - **Enable PostGIS extension**: The extension is actually enabled once you get the postgis image. However, you may like to enable the pgcrypto extension on the database startup. For that (add on your Dockerfile):
+
 ```sh
 RUN sed -i '/EXISTS postgis_tiger_geocoder;*/a CREATE EXTENSION IF NOT EXISTS pgcrypto;' \
         /docker-entrypoint-initdb.d/10_postgis.sh
 ```
+
 - **Full Dockerfile**: You can see SPAR database Dockerfile here: [SPAR DB Dockerfile](https://github.com/bcgov/nr-spar/blob/main/database/Dockerfile)
 
 ### The basics - Java with Maven
@@ -19,9 +21,9 @@ RUN sed -i '/EXISTS postgis_tiger_geocoder;*/a CREATE EXTENSION IF NOT EXISTS pg
   <version>${hibernate.version}</version>
 </dependency>
 ```
-- **Update JPA Dialect**: Update the project `application.properties` file:
+- **PostreSQL JPA Dialect**: Update the project `application.properties` file, if needed:
 ```
-spring.jpa.database-platform=org.hibernate.spatial.dialect.postgis.PostgisPG95Dialect
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
 ```
 That's it! Now you should be able to work with `Point`, `Geometry` and other formats out-of-the-box easily with Java and PostGIS.
 
@@ -92,6 +94,11 @@ Here's how a Point gets stored on the database:
 ### Notes
 - No `wrap` or `unwrap` methods are needed (marshall and unmarshall). Hibernate dependency handles everything :)
 - Geometry types were not covered here, but you can explore methods by yourself. Just deep dive into the `GeometryFactory` Java class.
+
+### GraalVM and Cloud-native image
+- Hibernate Spatial is currently NOT fully supported out of the box. You DO need to twik a bit.
+- You need to register a RuntimeHint that will be initializing Spatial Logger classes.
+- Here's SPAR configuration (feel free to copy): [HibernateSpatialCloudNativeConfig](https://github.com/bcgov/nr-spar/blob/main/backend/src/main/java/ca/bc/gov/backendstartapi/config/HibernateSpatialCloudNativeConfig.java)
 
 ### Rerefences
 
