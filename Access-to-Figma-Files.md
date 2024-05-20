@@ -60,3 +60,5 @@ This project is still under progress and no interfaces have been designed yet. T
 * **Add New Files:** If you have created a new Figma file for a feature, add a link in the appropriate section or create a new section following the format above.
 * **Update Links:** Ensure the links are up-to-date with the latest version of the Figma file.
 * **Suggestions and Improvements:** If you have suggestions to improve this wiki, please contact one of the designers or leave a comment in the discussions page.
+
+![image](https://github.com/bcgov/nr-spar/assets/99898407/e568a3de-4d61-4c7f-b9fb-8d298bd3a5ff)
