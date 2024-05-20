@@ -8,11 +8,11 @@ Welcome to Evergreen Team Wiki page.
 - [Connect to TEST Postgres DB locally with DBeaver](https://github.com/bcgov/nr-spar/wiki/Connecting-to-TEST-Postgres-DB-locally-with-DBeaver)
 - [New SPAR tables explained](https://github.com/bcgov/nr-spar/wiki/New-SPAR-tables-explained)
 
-## Scrum
-- [Story Points Estimation Chart](https://github.com/bcgov/nr-spar/wiki/Story-Points-Estimation-Chart)
-
 ## Design
 - [Access to Figma files](https://github.com/bcgov/nr-spar/wiki/Access-to-Figma-Files)
+
+## Scrum
+- [Story Points Estimation Chart](https://github.com/bcgov/nr-spar/wiki/Story-Points-Estimation-Chart)
 
 ## Lessons Learned
 - [Fluent Bit logs from OpenShift to OpenSearch](https://github.com/bcgov/nr-spar/wiki/Fluent-Bit-logs-from-OpenShift-to-OpenSearch)
