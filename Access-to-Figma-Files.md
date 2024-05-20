@@ -14,6 +14,8 @@ These are the top-priority features currently being developed or under active re
 1. **Organization Selection**
 * **Description:** Allows users to change the current organization they are working under
 * **Figma File:** [Organization Selection Figma](https://www.figma.com/design/n5TRI6CkYd7kwIcOULCP7y/Organization-selection?m=auto&t=C4qVOmUdY78NWPb8-6)
+![image](https://github.com/bcgov/nr-spar/assets/99898407/66680409-162f-4058-91f6-2b9d54800b15)
+
 
 2. **A-Class Seedlot Registration**
 * **Description:** Form that allows users to register a new A-class seedlot within the system
