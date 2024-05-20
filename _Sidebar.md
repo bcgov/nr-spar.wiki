@@ -11,6 +11,9 @@ Welcome to Evergreen Team Wiki page.
 ## Scrum
 - [Story Points Estimation Chart](https://github.com/bcgov/nr-spar/wiki/Story-Points-Estimation-Chart)
 
+## Design
+- [Access to Figma files](https://github.com/bcgov/nr-spar/wiki/Access-to-Figma-Files)
+
 ## Lessons Learned
 - [Fluent Bit logs from OpenShift to OpenSearch](https://github.com/bcgov/nr-spar/wiki/Fluent-Bit-logs-from-OpenShift-to-OpenSearch)
 - [Troubleshooting PostgreSQL Broken pipe connection lost](https://github.com/bcgov/nr-spar/wiki/Troubleshooting-PostgreSQL-Broken-pipe-connection-lost)
