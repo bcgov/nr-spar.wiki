@@ -6,6 +6,7 @@ This page contains links to Figma files organized by project, priority, and feat
 * Make sure you are logged into Figma with your access credentials
 * If you are unsure which file to access, consult one of the project's designers
 
+
 ## **🌲 Project: SPAR**
 
 ### 🎯 Major Priorities
@@ -53,8 +54,10 @@ These features need to be redesigned and are not ready for development. They wil
 * **Description:** A form that allows users to register a new B-class seedlot.
 * **Figma File:** [B-Class Seedlot Registration Figma](https://www.figma.com/design/XcQ4A3EtYnZyV2dRX5UGCv/B-Class-Seedlot-Registration---Design?m=auto&t=C4qVOmUdY78NWPb8-6)
 
+
 ## 🐿️ Project: CONSEP
 This project is still under progress and no interfaces have been designed yet. This section will be updated as soon as there are new interfaces ready for review or development.
+
 
 ## 🌱 How to Contribute
 * **Add New Files:** If you have created a new Figma file for a feature, add a link in the appropriate section or create a new section following the format above.
