@@ -20,6 +20,9 @@ Welcome to the Evergreen Team Wiki!
 **Data & Database**
 - Robb, Ron
 
+**DevOps**
+- Roberts, Derek - DevOps Specialist (@derekroberts)
+
 **Product Owner**
 - Donnelly, Sabina FOR:EX - Product Owner (SLDonnelly)
 
