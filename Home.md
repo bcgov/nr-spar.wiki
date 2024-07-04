@@ -21,10 +21,10 @@ Welcome to the Evergreen Team Wiki!
 - Robb, Ron
 
 **DevOps**
-- Roberts, Derek - DevOps Specialist (@derekroberts)
+- Roberts, Derek - DevOps Specialist (@DerekRoberts)
 
 **Product Owner**
-- Donnelly, Sabina FOR:EX - Product Owner (SLDonnelly)
+- Donnelly, Sabina FOR:EX - Product Owner (@SLDonnelly)
 
 ## Documentation for complicated things
 - [A-Class Area of Use SPZ](https://github.com/bcgov/nr-spar/wiki/A%E2%80%90Class-Area-of-Use-%E2%80%90-Seed-Plan-Zone)
