@@ -66,3 +66,43 @@ Step 12 detail:
 Similar to the above tests...
 1. Get the two extreme values by clicking on the column 2 times.
 2. Compare these two extreme values, where the lowest should be lower or equal to the highest in Cypress word, the lowest should be at.most(of the highest)
+
+***
+
+## Ownership Cypress Test
+
+### Test Case Steps
+
+1. User can go to Ownership(Step 2) seedlot registration form by clicking `Next` button on Step 1.
+2. Create a fixture to store static values like headings, subtitles etc.
+3. User can see correct information on Ownership(heading, subtitle).
+4. User can hide the owner agency section by clicking on the up arrow button.
+5. The owner agency section has the same title as the `Owner agency` and the subtitle is the same as `Owner portion(%)` which is 100% by default.
+6. User can uncheck the checkbox and change the `Owner agency` and `Owner location code`.
+7. User can change `Reserved (%)` and `Surplus (%)`.
+8. User can enter `Owner agency` by clicking `open the client search` modal.
+9. User can enter `Funding source` and `Method of payment` from the dropdown menu.
+10. User can click on `Add owner` button and a new owner agency section is added to the page.
+11. User can delete the owner agency section by clicking `Delete owner` button.
+12. User can change the `Owner portion(%)` the new owner agency section.
+13. User can click on `Next` button.
+
+### Test Case Expected Results
+
+Step 3:
+Create a test that imports fixture to check the title and subtitle.
+
+Step 6:
+Check for error msg when it is invalid `Owner agency` and `Owner location code`.
+
+After Step 7:
+The total of `Reserved (%)` and `Surplus (%)` should be equal to `Owner portion(%)` 
+
+After Step 8:
+Check the `Owner agency` and `Owner location code` are the same in the owner agency section as the one selected in `open the client search` modal.
+
+Step 12:
+Check for error msg if both the owner agency section should be more than 100% or less than 100%.
+
+After Step 13:
+User is on the Interim storage step and the SVG on Step 2 with the right tick is visible(that means completed).
