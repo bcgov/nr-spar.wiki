@@ -1,0 +1,68 @@
+## My Seedlots(`/seedlots/my-seedlots`)
+![316183404-fa4c6947-9d94-42b7-bcaa-4593973b0d90](https://github.com/bcgov/nr-spar/assets/31422051/038ab735-4282-43f3-a76d-1f4f79eb0fc8)
+
+### Test Case Steps
+1. User can see the table of My Seedlots.
+2. User clicks on any seedlot row.
+3. User can sort the table by clicking on any of the columns.
+4. User can use the search bar.
+5. Total number of seedlots are shown at the bottom of the table.
+6. User can decide how many rows of seedlots are shown on one page.
+7. User clicks on the next page.
+8. User can click on 'Register a new seedlot' button.
+9. Seedlot number sorting.
+10. Seedlot species sorting.
+11. Seedlot status sorting.
+12. Updated and Created date sorting.
+
+
+### Test Case Expected Results
+
+After step 2:
+It sends the user to that seedlot's page.
+
+After step 3:
+The user clicks on Seedlot number column and the table is rearranged in ascending order of Seedlot numbers.
+
+After step 4:
+Typing a particular seedlot number returns that seedlot's row.
+
+After step 6:
+The user clicks the dropdown menu at the bottom of the table and chooses 10 instead of 20, only 10 rows are shown on the current page.
+
+After step 7:
+Next page of rows are shown.
+
+After step 8:
+It redirects to `seedlots/register-a-class` page.
+
+Step 9 detail:
+
+Sorting test plan for seedlot_number (lowSeedlotNumber)
+  1. Press the Seedlot number column one time (ASC)
+  2. Get the first row's seedlot number and store it
+  3. Compare the first row's seedlot number to second row's
+  4. Press the Seedlot number column again (DESC)
+  5. Get the first row's seedlot number and store it (name it something else e.g. highSeedlotNumber)
+  6. Compare the first row's seedlot number to second row's
+  7. Compare lowSeedlotNumber and highSeedlotNumber
+
+Step 10 detail:
+
+  1. Click on the column one time
+  2. Record the first row's species (lowSpecies)
+  3. Click on the column again
+  4. Record the first row's species (highSpecies)
+  5. Compare the first char of lowSpecies and highSpecies
+  6. lowSpecies.charAt(0) <= highSpecies.charAt(0
+     e.g. cy.expect(lowSpecies.charCodeAt(0)).to.be.at.most(highSpecies.charCodeAt(0))
+
+Step 11 detail:
+
+Similar to species
+
+Step 12 detail:
+
+Similar to the above tests...
+  1. Get the two extreme values by clicking on the column 2 times.
+  2. Compare these two extreme values, where the lowest should be lower or equal to the highest in Cypress word, the lowest should be at.most(of the highest)
