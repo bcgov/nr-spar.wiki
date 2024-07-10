@@ -1,3 +1,11 @@
+## Login page
+
+## Test Case Steps
+1. User can navigate to the Login page.
+2. User can navigate to the IDIR login page.
+3. User can navigate to the BCeID login page.
+4. User can login with BCeID/IDIR.
+
 ## My Seedlots(`/seedlots/my-seedlots`)
 ![316183404-fa4c6947-9d94-42b7-bcaa-4593973b0d90](https://github.com/bcgov/nr-spar/assets/31422051/038ab735-4282-43f3-a76d-1f4f79eb0fc8)
 
