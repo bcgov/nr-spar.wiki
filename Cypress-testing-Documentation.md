@@ -23,6 +23,15 @@
 
 ###  Test Case Steps
 1. User can register an A-Class Seedlot with different species like pli, cw, dr, ep, and fdc.
+2. Check Agency acronym.
+3. Enter Agency number.
+4. Enter Email id, check for invalid email entries.
+5. Enter Seedlot species.
+6. Check default radio inputs for the Specify A-class source.
+7. Check default radio inputs for the Tree Seed Centre.
+8. Check default radio inputs for the location within B.C.
+9. Change the above 3 radio input fields.
+10. Check for the success message when the Seedlot is registered.
 
 ***
 
