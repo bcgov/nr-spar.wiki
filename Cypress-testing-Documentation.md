@@ -35,6 +35,14 @@
 
 ***
 
+## Seedlot Dashboard page
+
+### Test Case Steps
+1. Check that the correct title and subtitle are shown on the Seedlot Dashboard page.
+2. Check all the Seedlots are there in the table.
+
+***
+
 ## My Seedlots(`/seedlots/my-seedlots`)
 ![316183404-fa4c6947-9d94-42b7-bcaa-4593973b0d90](https://github.com/bcgov/nr-spar/assets/31422051/038ab735-4282-43f3-a76d-1f4f79eb0fc8)
 
@@ -51,7 +59,6 @@
 10. Seedlot species sorting.
 11. Seedlot status sorting.
 12. Updated and Created date sorting.
-
 
 ### Test Case Expected Results
 
