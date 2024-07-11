@@ -43,6 +43,16 @@
 
 ***
 
+## Seedlot Detail page
+
+### Test Case Steps
+1. Check that the correct title and subtitle are shown on the Seedlot Detail page.
+2. User can see the registration process bar has all the correct steps.
+3. User should see Seedlot Summary section correctly.
+4. User should see Applicant and Seedlot Information section correctly.
+
+***
+
 ## My Seedlots(`/seedlots/my-seedlots`)
 ![316183404-fa4c6947-9d94-42b7-bcaa-4593973b0d90](https://github.com/bcgov/nr-spar/assets/31422051/038ab735-4282-43f3-a76d-1f4f79eb0fc8)
 
