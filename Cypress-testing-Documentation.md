@@ -53,6 +53,20 @@
 
 ***
 
+## Edit Applicant Seedlot Info
+
+###  Test Case Steps
+
+1. User should be able to see and click the 'Edit Applicant' button on the Seedlot Details page.
+2. User should be able to change the email id.
+3. User should be able to change 'A-class source' radio input.
+4. User should be able to change 'Tree Seed Centre' radio input.
+5. User should be able to change 'location within B.C.' radio input.
+6. User should be able to click on 'Save edit' button.
+7. Verify all the changed information is displayed on the Seedlot Details page.
+
+***
+
 ## My Seedlots(`/seedlots/my-seedlots`)
 ![316183404-fa4c6947-9d94-42b7-bcaa-4593973b0d90](https://github.com/bcgov/nr-spar/assets/31422051/038ab735-4282-43f3-a76d-1f4f79eb0fc8)
 
