@@ -166,6 +166,16 @@ Similar to the above tests...
 23. User can press the 'Next' button and render Step 4 page.
 24. User can see the complete checkmark SVG in Step 3.
 
+### Test Case Expected Results
+
+Step 8 and Step 19 detail:
+* Change from 'Full name' to 'Acronym'.
+* Enter the test Acronym for eg. 'MOF'.
+* Click 'Search' button.
+* Select the first option.
+* Close the popup.
+* Check the same value is there in the Acronym(Cone Collector agency or Interim agency acronym) as selected in the popup.
+
 ***
 
 ## Ownership Cypress Test
@@ -204,3 +214,29 @@ Check for error msg if both the owner agency section should be more than 100% or
 
 After Step 12:
 User is on the Interim storage step and the SVG on Step 2 with the right tick is visible(that means completed).
+
+***
+
+## Orchard Cypress Test
+
+###  Test Case Steps
+
+1. Create a fixture to store static values like headings, subtitles etc.
+2. User can see correct information on Orchard(heading, subtitle).
+3. User can select any value from the Orchard dropdown option.
+4. User can see various Parent tree numbers of that Orchard in the Cone and pollen count section of Step 5.
+5. Check the functionality for additional Orchard selection and Parent tree numbers in Step 5.
+6. Check default gamete information.
+7. User can select a Female gametic and Male gametic option from the dropdown.
+8. User can change the radio buttons of gamete.
+9. Check default pollen information.
+10. User can change the radio buttons of pollen information.
+11. User can change the 'Contaminant pollen breeding percentage' by clicking on '-' and '+' buttons as well as entering into the text field.
+12. User can press the 'Next' button and render Step 5 page.
+13. User can see the complete checkmark SVG in Step 5.
+
+***
+
+## Extraction Cypress Test
+
+###  Test Case Steps
