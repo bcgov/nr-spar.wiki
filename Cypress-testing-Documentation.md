@@ -240,3 +240,31 @@ User is on the Interim storage step and the SVG on Step 2 with the right tick is
 ## Extraction Cypress Test
 
 ###  Test Case Steps
+
+1. Create a fixture to store static values like headings, subtitles etc.
+2. User can see correct information on Extraction(heading, subtitle).
+3. Check the default values of the Extraction agency.
+4. Check the default values of the Storage agency.
+5. User can uncheck the Tree Seed Center checkbox for the Extraction agency.
+6. User can type the Extractory agency acronym and the Extractory agency location code.
+7. User can enter the Extraction start date and Extraction end date.
+8. User can uncheck the Tree Seed Center checkbox for the Storage agency.
+9. User can type the Seed storage agency acronym and the Seed storage agency location code.
+10. User can enter the Storage start date and Storage end date.
+11. User can click on the Client search modal for the Extraction and Storage agency.
+
+### Test Case Expected Results
+
+Step 6 and Step 9:
+Check for error messages for invalid acronym and location code.
+
+Step 7 and Step 10:
+Check for error messages for invalid start and end dates.
+
+Step 11:
+* Change from 'Full name' to 'Acronym'.
+* Enter the test Acronym for eg. 'MOF'.
+* Click 'Search' button.
+* Select the first option.
+* Close the popup.
+* Check the same value is there in the Acronym(Extractory agency or Seed storage agency) as selected in the popup.
