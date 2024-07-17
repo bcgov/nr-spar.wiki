@@ -8,7 +8,7 @@
 
 ***
 
-## Dashboard page
+## Dashboard page(`/dashboard`)
 
 ###  Test Case Steps
 1. User can navigate to the Dashboard page.
@@ -19,7 +19,7 @@
 
 ***
 
-## Create A class Seedlot
+## Create A class Seedlot(`/seedlots/register-a-class`)
 
 ###  Test Case Steps
 1. User can register an A-Class Seedlot with different species like pli, cw, dr, ep, and fdc.
@@ -35,7 +35,7 @@
 
 ***
 
-## Seedlot Dashboard page
+## Seedlot Dashboard page(`/seedlots`)
 
 ### Test Case Steps
 1. Check that the correct title and subtitle are shown on the Seedlot Dashboard page.
@@ -43,7 +43,7 @@
 
 ***
 
-## Seedlot Detail page
+## Seedlot Detail page(`/seedlots/details/{seedlotNumber}`)
 
 ### Test Case Steps
 1. Check that the correct title and subtitle are shown on the Seedlot Detail page.
@@ -53,7 +53,7 @@
 
 ***
 
-## Edit Applicant Seedlot Info
+## Edit Applicant Seedlot Info(`/seedlots/edit-a-class-application/{seedlotNumber}`)
 
 ###  Test Case Steps
 
