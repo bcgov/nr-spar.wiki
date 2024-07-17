@@ -43,7 +43,7 @@
 
 ***
 
-## Seedlot Detail page(`/seedlots/details/{seedlotNumber}`)
+## Seedlot Detail page(`/seedlots/details`)
 
 ### Test Case Steps
 1. Check that the correct title and subtitle are shown on the Seedlot Detail page.
@@ -53,7 +53,7 @@
 
 ***
 
-## Edit Applicant Seedlot Info(`/seedlots/edit-a-class-application/{seedlotNumber}`)
+## Edit Applicant Seedlot Info(`/seedlots/edit-a-class-application`)
 
 ###  Test Case Steps
 
