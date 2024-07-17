@@ -178,7 +178,8 @@ Step 8 and Step 19 detail:
 
 Step 9 details:
 * Check validation errors for `Number of Containers`, `Volume per Containers (HI)` and `Volume of Cones (HI)`.
-* Check the logic for these fields follows this formula - `Number of Containers` * `Volume per Containers (HI)` = `Volume of Cones (HI)`.
+* Check the logic for these fields follows this formula -
+  > Number of Containers * Volume per Containers (HI) = Volume of Cones (HI).
 
 ***
 
