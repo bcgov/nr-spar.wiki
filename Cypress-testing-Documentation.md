@@ -176,6 +176,10 @@ Step 8 and Step 19 detail:
 * Close the popup.
 * Check the same value is there in the Acronym(Cone Collector agency or Interim agency acronym) as selected in the popup.
 
+Step 9 details:
+* Check validation errors for `Number of Containers`, `Volume per Containers (HI)` and `Volume of Cones (HI)`.
+* Check the logic for these fields follows this formula - `Number of Containers` * `Volume per Containers (HI)` = `Volume of Cones (HI)`.
+
 ***
 
 ## Ownership Cypress Test
