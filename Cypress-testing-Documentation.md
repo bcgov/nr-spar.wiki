@@ -57,12 +57,12 @@
 
 ###  Test Case Steps
 
-1. User should be able to see and click the 'Edit Applicant' button on the Seedlot Details page.
+1. User should be able to see and click the `Edit Applicant` button on the Seedlot Details page.
 2. User should be able to change the email id.
-3. User should be able to change 'A-class source' radio input.
-4. User should be able to change 'Tree Seed Centre' radio input.
-5. User should be able to change 'location within B.C.' radio input.
-6. User should be able to click on 'Save edit' button.
+3. User should be able to change `A-class source` radio input.
+4. User should be able to change `Tree Seed Centre` radio input.
+5. User should be able to change `location within B.C.` radio input.
+6. User should be able to click on `Save edit` button.
 7. Verify all the changed information is displayed on the Seedlot Details page.
 
 ***
@@ -78,7 +78,7 @@
 5. Total number of seedlots are shown at the bottom of the table.
 6. User can decide how many rows of seedlots are shown on one page.
 7. User clicks on the next page.
-8. User can click on 'Register a new seedlot' button.
+8. User can click on `Register a new seedlot` button.
 9. Seedlot number sorting.
 10. Seedlot species sorting.
 11. Seedlot status sorting.
@@ -152,7 +152,7 @@ Similar to the above tests...
 9. User should be able to change the Collection information date and other inputs.
 10. User should be able to check any checkbox in Collection methods.
 11. User should be able to write in the Comments text field.
-12. User can press the 'Next' button and render Step 2 page.
+12. User can press the `Next` button and render Step 2 page.
 13. User can see the complete checkmark SVG in Step 1.
 14. Check the correct title and subtitle on the Interim(Step 3) page.
 15. Check the linkage between Step 1 and Step 3.
@@ -161,17 +161,17 @@ Similar to the above tests...
 18. Check the error message for invalid inputs of Interim agency and Interim agency location code.
 19. User should be able to click the Client search modal.
 20. User should be able to change the Interim agency date inputs.
-21. User should be able to change the radio inputs of Storage facility type from 'OCV' to 'OTH'.
+21. User should be able to change the radio inputs of Storage facility type from `OCV` to `OTH`.
 22. User should see a textbox under the Storage facility and write a comment.
-23. User can press the 'Next' button and render Step 4 page.
+23. User can press the `Next` button and render Step 4 page.
 24. User can see the complete checkmark SVG in Step 3.
 
 ### Test Case Expected Results
 
 Step 8 and Step 19 detail:
-* Change from 'Full name' to 'Acronym'.
-* Enter the test Acronym for eg. 'MOF'.
-* Click 'Search' button.
+* Change from `Full name` to `Acronym`.
+* Enter the test Acronym for eg. `MOF`.
+* Click `Search` button.
 * Select the first option.
 * Close the popup.
 * Check the same value is there in the Acronym(Cone Collector agency or Interim agency acronym) as selected in the popup.
@@ -231,8 +231,8 @@ User is on the Interim storage step and the SVG on Step 2 with the right tick is
 8. User can change the radio buttons of gamete.
 9. Check default pollen information.
 10. User can change the radio buttons of pollen information.
-11. User can change the 'Contaminant pollen breeding percentage' by clicking on '-' and '+' buttons as well as entering into the text field.
-12. User can press the 'Next' button and render Step 5 page.
+11. User can change the `Contaminant pollen breeding percentage` by clicking on `-` and `+` buttons or entering into the text field.
+12. User can press the `Next` button and render Step 5 page.
 13. User can see the complete checkmark SVG in Step 5.
 
 ***
@@ -262,9 +262,9 @@ Step 7 and Step 10:
 Check for error messages for invalid start and end dates.
 
 Step 11:
-* Change from 'Full name' to 'Acronym'.
-* Enter the test Acronym for eg. 'MOF'.
-* Click 'Search' button.
+* Change from `Full name` to `Acronym`.
+* Enter the test Acronym for eg. `MOF`.
+* Click `Search` button.
 * Select the first option.
 * Close the popup.
 * Check the same value is there in the Acronym(Extractory agency or Seed storage agency) as selected in the popup.
