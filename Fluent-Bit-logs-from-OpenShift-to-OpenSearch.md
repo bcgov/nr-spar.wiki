@@ -1,3 +1,10 @@
+### August 2024 notice
+The New SPAR application has now logs being sent to Kibana, instead of OpenSearch, due to OCIO SysDig integration. Please take a look at this page on Confluence for more information (logs location, retention period): https://apps.nrs.gov.bc.ca/int/confluence/display/FSADT2/Application+Logs
+
+But if you're looking to learn the steps to setup your services with OpenSearch, please keep going.
+
+### End of August 2024 notice
+
 Observability is related the extent to which you can understand the internal state or condition of a complex system based only on knowledge of its external outputs.(1) With that, we're working to add observability features to SPAR, and send logs to OpenSearch.
 
 In order to have a fully working system, you'll need to:
