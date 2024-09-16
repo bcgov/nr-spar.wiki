@@ -4,6 +4,7 @@ Welcome to Evergreen Team Wiki page.
 - [Architecture](https://github.com/bcgov/nr-spar/wiki/Architecture)
 - [Pull Request Guideline](https://github.com/bcgov/nr-spar/wiki/Pull-Request-Guideline)
 - [Cypress testing Documentation](https://github.com/bcgov/nr-spar/wiki/Cypress-testing-Documentation)
+- [Sysdig integration](https://github.com/bcgov/nr-spar/wiki/Sysdig-Integration)
 
 ## Database
 - [Connect to TEST Postgres DB locally with DBeaver](https://github.com/bcgov/nr-spar/wiki/Connecting-to-TEST-Postgres-DB-locally-with-DBeaver)
