@@ -8,17 +8,16 @@ Welcome to the Evergreen Team Wiki!
 
 ### Team members
 **Developers**
-- de Campos, Ricardo WLRS:EX - Full Stack Developer (@rmcampos)
 - Gaseta, Matheus WLRS:EX - Full Stack Developer (@mgaseta)
-- Yu, Craig WLRS:EX - Full Stack Developer (@craigyu)
+- Peng, Xiao WLRS:EX - Full Stack Developer (@xiaopeng0202)
 - Vadgama, Nisarg WLRS:EX - Full Stack Developer (@ngunner15)
 
 **Designers**
 - Ginley, Kevin WLRS:EX - Senior UX Practitioner (@kevinginley)
-- Marsoleta, Michelly WLRS:EX - UX Designer (@mmarsoleta)
+
 
 **Data & Database**
-- Robb, Ron - Data Overlord (@ronrobb)
+- Netherton, Kevin WLRS:EX - Data and Lead Solution Architect (@franTarkenton)
 
 **DevOps**
 - Roberts, Derek - DevOps Specialist (@DerekRoberts)
