@@ -273,3 +273,28 @@ Step 11:
 * Select the first option.
 * Close the popup.
 * Check the same value is there in the Acronym(Extractory agency or Seed storage agency) as selected in the popup.
+
+## Parent tree Cypress Test-I
+
+###  Test Case Steps
+
+1. Add the primary and secondary orchard in step-4 if they are empty.
+2. Check the page title and subtitle.
+3. User can close and open Accordian and access links in the Accordian.
+![image](https://github.com/user-attachments/assets/07722a7c-8d9d-47d6-9132-6ddfa3ca61e1)
+4. Check for errors in cone and pollen count columns.
+5. User can add hidden columns in the table by clicking `Show/hide columns` button.
+6. Check `More Options` button functionality.
+7. Check Pagination.
+8. Check `Calculate Metrics` button.
+
+### Test Case Expected Results
+
+Step 1: Sometimes GitHub Actions does not save Orchard page changes. This step checks primary and secondary orchards in Step-4 and adds them if missing.
+![image](https://github.com/user-attachments/assets/7fab07ab-62b7-4237-819b-454a9a17fee5)
+
+Step 6: Check the download CSV and upload CSV options. Also check the clean table option, which removes all the data from the table.
+
+Step 7: Check if user can select 20 rows to be shown in a table instead of the default 40. Also, check the forward arrow button and the backward arrow button.
+
+Step 8: Check if the `Genetic worth and percent of Tested parent tree contribution`, `Effective population size and diversity` and `Orchard parent tree geospatial summary` section are visible when clicking `Calculate Metrics` button.
