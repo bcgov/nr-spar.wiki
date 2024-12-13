@@ -345,3 +345,5 @@ Step 6: Check if the `Genetic worth and percent of Tested parent tree contributi
 Step 4: Check the download CSV and upload CSV options. Also check the clean table option, which removes all the data from the table.
 
 Step 7: Check if the `Mean latitude`, `Mean longitude` and `Mean elevation` section are updated when clicking `Calculate Metrics` button.
+
+***
