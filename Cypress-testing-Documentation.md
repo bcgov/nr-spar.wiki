@@ -274,6 +274,8 @@ Step 11:
 * Close the popup.
 * Check the same value is there in the Acronym(Extractory agency or Seed storage agency) as selected in the popup.
 
+***
+
 ## Parent tree Cypress Test-I
 
 ###  Test Case Steps
@@ -298,3 +300,5 @@ Step 6: Check the download CSV and upload CSV options. Also check the clean tabl
 Step 7: Check if user can select 20 rows to be shown in a table instead of the default 40. Also, check the forward arrow button and the backward arrow button.
 
 Step 8: Check if the `Genetic worth and percent of Tested parent tree contribution`, `Effective population size and diversity` and `Orchard parent tree geospatial summary` section are visible when clicking `Calculate Metrics` button.
+
+***
