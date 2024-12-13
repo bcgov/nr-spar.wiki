@@ -276,7 +276,7 @@ Step 11:
 
 ***
 
-## Parent tree Cypress Test-I
+## Parent tree Cypress Test-I(Cone and pollen count)
 
 ###  Test Case Steps
 
@@ -300,5 +300,30 @@ Step 6: Check the download CSV and upload CSV options. Also check the clean tabl
 Step 7: Check if user can select 20 rows to be shown in a table instead of the default 40. Also, check the forward arrow button and the backward arrow button.
 
 Step 8: Check if the `Genetic worth and percent of Tested parent tree contribution`, `Effective population size and diversity` and `Orchard parent tree geospatial summary` section are visible when clicking `Calculate Metrics` button.
+
+***
+
+## Parent tree Cypress Test-II(SMP success on parent)
+
+###  Test Case Steps
+
+1. Check the page title and subtitle.
+2. Check the checkbox default state.
+3. Change the checkbox default state.
+4. User can add hidden columns in the table by clicking `Show/hide columns` button.
+5. Check `More Options` button functionality.
+6. Check `Calculate Metrics` button.
+
+### Test Case Expected Results
+
+Step 3: Click the checkbox, and new input values appear.
+![image](https://github.com/user-attachments/assets/a258abe6-c060-4431-9800-2e432d99388f)
+You can fill all the columns of `SMP success on parent (%)` and `Non-orchard pollen contam. (%)` through the new input fields.
+Check all the values and edit them.
+Also, check for error values and error messages.
+
+Step 5: Check the download CSV and upload CSV options. Also check the clean table option, which removes all the data from the table.
+
+Step 6: Check if the `Genetic worth and percent of Tested parent tree contribution`, `Effective population size and diversity` and `Orchard parent tree geospatial summary` section are visible when clicking `Calculate Metrics` button.
 
 ***
