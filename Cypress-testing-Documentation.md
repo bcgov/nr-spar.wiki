@@ -327,3 +327,21 @@ Step 5: Check the download CSV and upload CSV options. Also check the clean tabl
 Step 6: Check if the `Genetic worth and percent of Tested parent tree contribution`, `Effective population size and diversity` and `Orchard parent tree geospatial summary` section are visible when clicking `Calculate Metrics` button.
 
 ***
+
+## Parent tree Cypress Test-III(Calculation of SMP mix)
+
+###  Test Case Steps
+
+1. Check the page title and subtitle.
+2. User can add a row to the table.
+3. User can add hidden columns in the table by clicking `Show/hide columns` button.
+4. Check `More Options` button functionality.
+5. Check invalid Parent tree numbers and Volume values.
+6. Check Proportion value.
+7. Check `Calculate Metrics` button.
+
+### Test Case Expected Results
+
+Step 4: Check the download CSV and upload CSV options. Also check the clean table option, which removes all the data from the table.
+
+Step 7: Check if the `Mean latitude`, `Mean longitude` and `Mean elevation` section are updated when clicking `Calculate Metrics` button.
