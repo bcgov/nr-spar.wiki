@@ -347,3 +347,21 @@ Step 4: Check the download CSV and upload CSV options. Also check the clean tabl
 Step 7: Check if the `Mean latitude`, `Mean longitude` and `Mean elevation` section are updated when clicking `Calculate Metrics` button.
 
 ***
+
+## Create A class Seedlot-FDI(`/seedlots/register-a-class`)
+
+###  Test Case Steps
+
+1. User can register an A-Class Seedlot with fdi species.
+2. Enter Agency number.
+3. Enter Email id.
+4. Enter Seedlot species.
+5. Change radio inputs for the Specify A-class source.
+6. Change radio inputs for the location within B.C.
+7. Check for the success message when the Seedlot is registered.
+
+### Test Case Expected Results
+
+Step 1: Register FDI species for Parent tree calculations.
+
+***
