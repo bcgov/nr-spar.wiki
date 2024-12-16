@@ -377,8 +377,10 @@ Step 1: Register FDI species for Parent tree calculations.
 
 ### Test Case Expected Results
 
-Step 3: Check `Total number of parent trees`, `Total number of cone count` and `Total number of pollen count` by counting all the data in the parent tree table against this section
+Step 3: Check `Total number of parent trees`, `Total number of cone count` and `Total number of pollen count` by counting all the data in the parent tree table against this section:
+
 ![image](https://github.com/user-attachments/assets/2bd894d6-7681-48b4-bd35-5182324f6c2c)
+
 Also, store `Effective population size (Ne)` value.
 
 Step 4: Remove pollen count and cone count for a parent tree and check the `Total number of parent trees`, `Total number of cone count` and `Total number of pollen count` fields.
