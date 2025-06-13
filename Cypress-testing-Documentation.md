@@ -404,4 +404,8 @@ Also, `Effective population size (Ne)` after removing one contributing parent tr
 6. Verify the validation of the table fields.
 7. Check `Cont + Dry seed` - `Container weight` = `Dry weight`.
 8. `MC value (%)` value is automatically calculated when a User enters all the data in a new row.
-9. 
+9. User should be able to change the Start date and End date inputs.
+10. User should be able to change the Category inputs.
+11. User should see a textbox at the bottom of the page and write a comment.
+12. User should see the average of all `MC value (%)` fields in the `Test result` when clicking on `Calculate average` button.
+13. Check the functionality of all the buttons.
