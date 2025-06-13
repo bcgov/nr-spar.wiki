@@ -395,3 +395,13 @@ Also, `Effective population size (Ne)` after removing one contributing parent tr
 ## Moisture Content Screen(`/consep/manual-moisture-content/{seedlot_num}`)
 
 ###  Test Case Steps
+
+1. Check the page title and subtitle.
+2. Check all the fields in Activity Summary are correct.(eg. Seedlot Number, Request ID, etc)
+3. User can add a row to the table.
+4. User can clear all the data by clicking `Clear data` button in the table.
+5. User can sort the table by each column.
+6. Verify the validation of the table fields.
+7. Check `Cont + Dry seed` - `Container weight` = `Dry weight`.
+8. `MC value (%)` value is automatically calculated when a User enters all the data in a new row.
+9. 
