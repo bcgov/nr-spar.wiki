@@ -1,3 +1,5 @@
+# SPAR
+
 ## Login page
 
 ###  Test Case Steps
@@ -385,3 +387,11 @@ Also, store `Effective population size (Ne)` value.
 
 Step 4: Remove pollen count and cone count for a parent tree and check the `Total number of parent trees`, `Total number of cone count` and `Total number of pollen count` fields.
 Also, `Effective population size (Ne)` after removing one contributing parent tree should be less than the value in Step 3.
+
+***
+
+# CONSEP
+
+## Moisture Content Screen(`/consep/manual-moisture-content/{seedlot_num}`)
+
+###  Test Case Steps
