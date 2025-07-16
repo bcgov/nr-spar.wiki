@@ -2,6 +2,7 @@ Welcome to Evergreen Team Wiki page.
 ## Home
 - [Problem Statement and Goals](https://github.com/bcgov/nr-spar/wiki/Problem-Statement-and-Goals)
 - [Architecture](https://github.com/bcgov/nr-spar/wiki/Architecture)
+- [SPAR Tech Handover]
 - [Pull Request Guideline](https://github.com/bcgov/nr-spar/wiki/Pull-Request-Guideline)
 - [Cypress testing Documentation](https://github.com/bcgov/nr-spar/wiki/Cypress-testing-Documentation)
 - [Sysdig integration](https://github.com/bcgov/nr-spar/wiki/Sysdig-Integration)
