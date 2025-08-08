@@ -54,7 +54,6 @@ Do function test for the changes related to the ticket, both success and error c
 Do regression test for the rest of the application, make sure the current change won't impact the existing functionality
 Ticket status: Review
 
-Follow the PR guideline here: https://github.com/bcgov/nr-spar/wiki/Pull-Request-Guideline
 
 Review process for PROD release: 
 
