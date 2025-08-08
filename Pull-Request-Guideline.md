@@ -26,7 +26,7 @@ Reviewing a PR can be time-consuming, and each PR is different, potentially requ
 ## PR Merge
 The number of approvals required from reviewers depends on the size of the team. In the case of Team Evergreen, **2** approvals are needed by default. However, in cases where this isn't possible, such as when developer(s) are on vacation, 1 approval might be sufficient, but it is recommended to invite developers from another team to conduct a review.
 
-##PR Test and QA review strategy
+## PR Test and QA review strategy
 
 This documentation includes the testing strategy for each single feature ticket as well as the PROD release. 
 
