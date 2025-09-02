@@ -1,42 +1,50 @@
 This documentation includes the testing strategy for each single feature ticket as well as the PROD release. 
 
-Test process for single ticket: 
-Ticket status: Work in Progress
+## Test process for single ticket: 
+### Ticket status: Work in Progress
 
 When developers are working on a ticket, developers should take the responsibility of that ticket, which includes:
 
-Understand the requirement in the ticket, discuss with team members if there is any concern or question about the implementation, design, UI etc.
-If this is an api change, add or update the unit tests in code
-If this is a frontend change and the component is stable that we won't modify it in the near future, write an integration test. In the case there is no need to write a test at this moment, we still need to think and keep in mind what we need to test, and do it manually
-Run the application locally and test the changes
-Do function test for the changes related to the ticket, both success and error cases
-Make sure it meets the acceptance criteria
-Make sure it aligns with the design
-If in any case we feel the scope of the ticket increases, could always create a follow up ticket to address. Link the current and new tickets, also need to put a comment to explain the situation. We can do the adjustment based on the situation for the current ticket, but the changes need to be good enough to go to production, and won't confuse our users
-Do regression test for the rest of the application, make sure the current change won't impact the existing functionality
-Create a pull request for review, and describe what has been done in the pull request description
-Check SonarCloud analysis to see if there is any security warnings or code smells
-Check pipeline running for PR opening
-Notify a designer on the team to review the PR if the code affects something user-facing.
-Once PR is approved, merge the PR and check the pipeline running for TEST deployment
-Test in dev environment
-Do function test for the changes related to the ticket, both success and error cases
-Do regression test for the rest of the application, make sure the current change won't impact the existing functionality
-Ticket status: Review
+* Understand the requirement in the ticket, discuss with team members if there is any concern or question about the implementation, design, UI etc.
+* If this is an api change, add or update the tests in code
+* If this is a frontend change and the component is stable that we won't modify it in the near future, write a test. In the case there is no need to write a test at this moment, we still need to think and keep in mind what we need to test, and do it manually
+* Run the application locally and test the changes (manually)
+  * Do function test for the changes related to the ticket, both success and error cases
+    * Make sure it meets the acceptance criteria
+    * Make sure it aligns with the design
+    * If in any case we feel the scope of the ticket increases, could always create a follow up ticket to address. Link the current and new tickets, also need to put a comment to explain the situation. We can do the adjustment based on the situation for the current ticket, but the changes need to be good enough to go to production, and won't confuse our users
+  * Do regression test for the rest of the application, make sure the current change won't impact the existing functionality
+* Create a pull request for review, and describe what has been done in the pull request description
+* Check Sonar cloud analysis to see if there is any security warnings or code smells
+* Check pipeline running for PR opening
+* Verify the dev deployment works (same as above when test the application locally) 
+* Once PR is approved, merge the PR and check the pipeline running for test deployment
+* Verify the test deployment works
+  * Do function test for the changes related to the ticket, both success and error cases
+  * Do regression test for the rest of the application, make sure the current change won't impact the existing functionality
+  * If the ticket is about adding/updating api endpoints, verify the Swagger, make sure the new endpoints are callable and return as expected
 
-Follow the PR guideline here: https://github.com/bcgov/nr-spar/wiki/Pull-Request-Guideline
+### Ticket status: Code Review
 
-Review process for PROD release: 
+When the pull request for the ticket is ready for code review, assign the pull request to another developer to do code review, which includes:
 
-When the team is ready to publish a release in PROD environment, we need have at least one developer and one non-technical team member (normally PO) to test in SPAR TEST environment.
+* Code review
+  * features and functionalities are implemented to meet acceptance criteria
+  * new code keeps the consistency
+  * new code is easy to read and understand for long term maintainability
+  * documentation is added if need 
+  * tests are added if need
+* Test in the dev deployment
+  * Do function test for the changes related to the ticket
+  * Do regression test for the rest of the application
 
-Do user test and functional test to confirm all the new features and fixes added since last release meet the business requirement (our new features since last release can be found in the release please pull request)
-Do regression test to make sure the rest of application still works as expected
-Do stress test and try to break it, to see if there is any missing bugs or improvement we need to capture
+### Ticket status: Review/QA
 
-Once we are done for the prod release, we need at least one developer and one non-technical team member (normally PO) to verify the SPAR PROD environment. 
+When the pull request for the ticket is merged to main branch and deployed to SPAR TEST environment, we will need a developer and a non technical team member to test the TEST environment.
 
-
-   
-
-
+* If the ticket is about frontend changes, or any changes in backend that impact the frontend behaviour, we need one developer (normally the PR reviewer) and one non-technical team member to test the SPAR TEST environment:
+  * Make sure the SPAR TEST environment is accessible
+  * Do function test for the changes related to the ticket, both success and error cases, and make sure it meets the acceptance criteria and meets the business requirement
+  * Do regression test for the rest of the application
+  * If find anything need to be fixed or improved, depends on the complexity and priority, either create a new ticket to address or reopen the current ticket for fixes
+* If the ticket is about adding/updating api endpoints, one developer (PR reviewer) needs to verify the API Gateway in AWS DEV environment
