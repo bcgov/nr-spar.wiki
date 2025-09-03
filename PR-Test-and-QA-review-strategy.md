@@ -47,4 +47,4 @@ When the pull request for the ticket is merged to main branch and deployed to SP
   * Do function test for the changes related to the ticket, both success and error cases, and make sure it meets the acceptance criteria and meets the business requirement
   * Do regression test for the rest of the application
   * If find anything need to be fixed or improved, depends on the complexity and priority, either create a new ticket to address or reopen the current ticket for fixes
-* If the ticket is about adding/updating api endpoints, one developer (PR reviewer) needs to verify the API Gateway in AWS DEV environment
+* If the ticket is about adding/updating api endpoints, one developer (PR reviewer) needs to verify the api in Swagger
