@@ -18,11 +18,6 @@ When developers are working on a ticket, developers should take the responsibili
 * Check Sonar cloud analysis to see if there is any security warnings or code smells
 * Check pipeline running for PR opening
 * Verify the dev deployment works (same as above when test the application locally) 
-* Once PR is approved, merge the PR and check the pipeline running for test deployment
-* Verify the test deployment works
-  * Do function test for the changes related to the ticket, both success and error cases
-  * Do regression test for the rest of the application, make sure the current change won't impact the existing functionality
-  * If the ticket is about adding/updating api endpoints, verify the Swagger, make sure the new endpoints are callable and return as expected
 
 ### Ticket status: In Review
 
@@ -39,6 +34,13 @@ When the pull request for the ticket is ready for code review, assign the pull r
   * Do regression test for the rest of the application
 
 ### Ticket status: Done (pr merged)
+
+Once PR is approved, the pr owner (developer who opens the pr) needs to merge the PR:
+* Check the pipeline running for test deployment
+* Verify the test deployment works
+  * Do function test for the changes related to the ticket, both success and error cases
+  * Do regression test for the rest of the application, make sure the current change won't impact the existing functionality
+  * If the ticket is about adding/updating api endpoints, verify the Swagger, make sure the new endpoints are callable and return as expected
 
 When the pull request for the ticket is merged to main branch and deployed to SPAR TEST environment, we will need a developer and a non technical team member to test the TEST environment.
 
