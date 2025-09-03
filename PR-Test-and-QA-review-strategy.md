@@ -24,7 +24,7 @@ When developers are working on a ticket, developers should take the responsibili
   * Do regression test for the rest of the application, make sure the current change won't impact the existing functionality
   * If the ticket is about adding/updating api endpoints, verify the Swagger, make sure the new endpoints are callable and return as expected
 
-### Ticket status: Code Review
+### Ticket status: In Review
 
 When the pull request for the ticket is ready for code review, assign the pull request to another developer to do code review, which includes:
 
@@ -38,7 +38,7 @@ When the pull request for the ticket is ready for code review, assign the pull r
   * Do function test for the changes related to the ticket
   * Do regression test for the rest of the application
 
-### Ticket status: Review/QA
+### Ticket status: Done (pr merged)
 
 When the pull request for the ticket is merged to main branch and deployed to SPAR TEST environment, we will need a developer and a non technical team member to test the TEST environment.
 
