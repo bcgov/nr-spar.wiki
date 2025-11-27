@@ -13,9 +13,9 @@ Stop the API temporarily to prevent traffic during the DB restore process.
 ```
 oc scale deployment nr-spar-2218-backend --replicas=0
 ```
-#### 3. Rename the Current Database DeploymentConfig
+#### 3. Rename the Current Database Deployment Config
 
-Rename the active DB DeploymentConfig so the new DB deployment can take over cleanly. This preserves the original deployment for rollback or debugging.
+Rename the active DB deployment config so the new DB deployment can take over cleanly. This preserves the original deployment for rollback or debugging.
 
 ```
 ./rename_deployment.sh nr-spar-2218-database nr-spar-2218-database-prev
@@ -91,9 +91,11 @@ oc get deployments -o name | grep -iE "^deployment\.apps/(${SOURCE_DEPLOYMENT}|$
 ```
 #### 4. Deploy a Fresh Database Instance
 
-Create a brand-new database DeploymentConfig and PVC from our template `common/openshift.database.yml`. Update the PVC name in the template to avoid conflicts with the existing database PVC:
+Create a brand-new database deployment config and PVC from our template `common/openshift.database.yml`. Update the PVC name in the template to avoid conflicts with the existing database PVC:
 
 <img width="585" height="304" alt="Screenshot 2025-11-27 at 2 42 40 PM" src="https://github.com/user-attachments/assets/ac873053-425c-438c-8899-cb1ff2ab6c6f" />
+
+Run the following script to create a new database deployment config with a new PVC:
 ```
 oc process -f openshift.database.yml \
   -p ZONE=2218 \
