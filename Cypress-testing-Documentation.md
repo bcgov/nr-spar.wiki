@@ -423,7 +423,7 @@ Also, `Effective population size (Ne)` after removing one contributing parent tr
 7. User should see two Replicate section in Impurities.
 8. User should be able to change the Start date and End date inputs.
 9. User should be able to change the Category inputs.
-10. User can add impurity by clicking 'Add Impurities' button.
+10. User can add impurity by clicking `Add Impurities` button.
 11. Check validation of the Replicates; the user cannot add more than 10 impurities in the replicate section.
 12. User should see a textbox at the bottom of the page and write a comment.
 13. Check the functionality of all the buttons.
