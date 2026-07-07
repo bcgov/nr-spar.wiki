@@ -427,3 +427,16 @@ Also, `Effective population size (Ne)` after removing one contributing parent tr
 11. Check validation of the Replicates; the user cannot add more than 10 impurities in the replicate section.
 12. User should see a textbox at the bottom of the page and write a comment.
 13. Check the functionality of all the buttons.
+
+## Favourite Page(`/consep/favourite-activities`)
+
+### Test Case Steps
+
+1. Check the page title and subtitle.
+2. When the user clicks on `Add favourite activity` button the favourite activity modal appears.
+3. Check the functionality of all the buttons on the modal.
+4. User can use the search functionality of modal.
+5. Validate the checkbox functionality by selecting three activities and clicking `Add to favourites` button; all three activities should appear on the favourite activity page.
+6. User can highlight the favourite activity by clicking on the `Highlight shortcut` option on the card, check the background color change for that card.
+7. User can delete the favourite activity by clicking on the `Delete shortcut` option on the card.
+8. Check the validation for maximum allowed favourite activity card - 12 cards.
