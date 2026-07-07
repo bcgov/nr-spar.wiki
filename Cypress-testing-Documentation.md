@@ -409,3 +409,21 @@ Also, `Effective population size (Ne)` after removing one contributing parent tr
 11. User should see a textbox at the bottom of the page and write a comment.
 12. User should see the average of all `MC value (%)` fields in the `Test result` when clicking on `Calculate average` button.
 13. Check the functionality of all the buttons.
+
+## Purity Content Screen(`/consep/manual-purity-content/{seedlot_num}`)
+
+###  Test Case Steps
+
+1. Check the page title and subtitle.
+2. Check all the fields in Activity Summary are correct.(eg. Seedlot Number, Request ID, etc)
+3. User can add a row to the table.
+4. User can clear all the data by clicking `Clear data` button in the table.
+5. User can sort the table by each column.
+6. Verify the validation of the table fields.
+7. User should see two Replicate section in Impurities.
+8. User should be able to change the Start date and End date inputs.
+9. User should be able to change the Category inputs.
+10. User can add impurity by clicking 'Add Impurities' button.
+11. Check validation of the Replicates; the user cannot add more than 10 impurities in the replicate section.
+12. User should see a textbox at the bottom of the page and write a comment.
+13. Check the functionality of all the buttons.
